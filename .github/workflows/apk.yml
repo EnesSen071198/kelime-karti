@@ -39,11 +39,14 @@ jobs:
           echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/upload.jks"
           echo "KEYSTORE_PATH=$RUNNER_TEMP/upload.jks" >> "$GITHUB_ENV"
 
-      - name: İmzalı AAB (Google Play için)
-        if: env.KEYSTORE_BASE64 != ''
+      - name: Release AAB (anahtar varsa imzalı, Google Play için)
         run: |
           ./gradlew :app:bundleRelease --no-daemon
-          cp app/build/outputs/bundle/release/app-release.aab "out/KelimeKarti-v${VERSION_CODE}.aab"
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            cp app/build/outputs/bundle/release/app-release.aab "out/KelimeKarti-v${VERSION_CODE}.aab"
+          else
+            echo "::warning::Yükleme anahtarı secret'ları yok; AAB imzasız, yayınlanmadı."
+          fi
 
       - uses: actions/upload-artifact@v4
         with:
