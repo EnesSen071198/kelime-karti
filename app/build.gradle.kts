@@ -7,19 +7,37 @@ plugins {
 
 android {
     namespace = "com.enes.kelimekarti"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
+        // ⚠️ Play'e ilk yüklemeden sonra applicationId ASLA değiştirilemez.
         applicationId = "com.enes.kelimekarti"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        targetSdk = 36
+        // CI her derlemede artan numara verir (Play aynı versionCode'u ikinci kez kabul etmez).
+        versionCode = System.getenv("VERSION_CODE")?.toIntOrNull() ?: 1
+        versionName = "1.0.${System.getenv("VERSION_CODE") ?: "0"}"
+    }
+
+    // Yükleme anahtarı (upload key) yalnızca GitHub Secrets'tan gelir, repoya asla girmez.
+    val keystorePath = System.getenv("KEYSTORE_PATH")
+    signingConfigs {
+        if (keystorePath != null) {
+            create("upload") {
+                storeFile = file(keystorePath)
+                storePassword = System.getenv("KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("KEY_ALIAS")
+                keyPassword = System.getenv("KEY_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            if (keystorePath != null) signingConfig = signingConfigs.getByName("upload")
         }
     }
     compileOptions {
