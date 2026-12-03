@@ -1,3 +1,8 @@
+---
+title: Kartiko – Gizlilik Politikası
+permalink: /privacy-policy/
+---
+
 # Kartiko – Gizlilik Politikası / Privacy Policy
 
 _Son güncelleme / Last updated: 3 Aralık 2026_
