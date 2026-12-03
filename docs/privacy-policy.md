@@ -1,10 +1,10 @@
-# Kelime Kartı – Gizlilik Politikası / Privacy Policy
+# Kartiko – Gizlilik Politikası / Privacy Policy
 
 _Son güncelleme / Last updated: 3 Aralık 2026_
 
 ## Türkçe
 
-Kelime Kartı ("Uygulama") bağımsız bir geliştiricinin yaptığı kelime öğrenme uygulamasıdır.
+Kartiko ("Uygulama") bağımsız bir geliştiricinin yaptığı kelime öğrenme uygulamasıdır.
 
 - **Toplanan veri yoktur.** Uygulama hiçbir kişisel veri toplamaz, saklamaz veya üçüncü taraflarla paylaşmaz.
 - **İnternet izni yoktur.** Uygulama internete bağlanmaz; reklam, analiz (analytics) veya takip aracı içermez.
@@ -17,7 +17,7 @@ Sorularınız için: Google Play sayfasındaki geliştirici e-posta adresi.
 
 ## English
 
-Kelime Kartı ("the App") is a vocabulary learning app.
+Kartiko ("the App") is a vocabulary learning app.
 
 - **No data collected.** The App does not collect, store on any server, or share any personal data.
 - **No internet permission.** The App does not connect to the internet and contains no ads, analytics, or tracking.

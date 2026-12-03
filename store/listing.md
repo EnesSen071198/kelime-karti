@@ -6,7 +6,7 @@ Play Console → **Büyüme (Grow) → Mağaza varlığı → Ana mağaza giriş
 
 **Uygulama adı** (en fazla 30 karakter)
 ```
-Kelime Kartı: Saatlik Widget
+Kartiko: Kelime Widget'ı
 ```
 
 **Kısa açıklama** (en fazla 80 karakter)
@@ -16,7 +16,7 @@ Ana ekranda her saat yeni bir İngilizce kelime. Aralıklı tekrarla kalıcı ö
 
 **Tam açıklama** (en fazla 4000 karakter)
 ```
-Kelime ezberlemek için uygulamayı açmayı unutuyor musun? Kelime Kartı kelimeyi sana getirir.
+Kelime ezberlemek için uygulamayı açmayı unutuyor musun? Kartiko kelimeyi sana getirir.
 
 Ana ekran widget'ı sana sürekli yeni bir İngilizce kelime gösterir. Biliyorsan "Biliyorum" de, bir daha karşına çıkmasın. Bilmiyorsan "Öğreneceğim" de; aralıklı tekrar (SM-2) onu tam unutmak üzereyken tekrar önüne getirsin.
 
@@ -50,7 +50,7 @@ Kaynaklar: CEFR-J Wordlist (Tono, TUFS), Octanove Vocabulary Profile C1/C2 (CC B
 
 **App name**
 ```
-Kelime Kartı: Hourly Word
+Kartiko: Vocabulary Widget
 ```
 
 **Short description**
@@ -60,7 +60,7 @@ English words on your home screen all day. Know it or learn it with SM-2.
 
 **Full description**
 ```
-Forget to open your flashcard app? Kelime Kartı brings the word to you.
+Forget to open your flashcard app? Kartiko brings the word to you.
 
 The home-screen widget keeps showing new English words. Tap "I know it" to skip, or "I'll learn it" to add it to spaced repetition (SM-2).
 

@@ -177,7 +177,7 @@ private fun pinWidget(context: Context) {
     if (awm.isRequestPinAppWidgetSupported) {
         awm.requestPinAppWidget(ComponentName(context, WordWidgetReceiver::class.java), null, null)
     } else {
-        toast(context, "Ana ekrana uzun bas → Widget'lar → Kelime Kartı")
+        toast(context, "Ana ekrana uzun bas → Widget'lar → Kartiko")
     }
 }
 

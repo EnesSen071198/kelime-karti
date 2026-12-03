@@ -55,7 +55,7 @@ fun HomeScreen(
         Modifier.verticalScroll(rememberScrollState()).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        Text("Kelime Kartı", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.ExtraBold)
+        Text("Kartiko", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.ExtraBold)
 
         StreakCard(streak)
 

@@ -6,7 +6,7 @@
 
 | Gereken | Nerede |
 |---|---|
-| İmzalı AAB | GitHub → Releases → `latest` → `KelimeKarti-vNN.aab` |
+| İmzalı AAB | GitHub → Releases → `latest` → `Kartiko-vNN.aab` |
 | 512×512 simge | `store/icon-512.png` |
 | 1024×500 öne çıkan görsel | `store/feature-graphic-1024x500.png` |
 | Mağaza metinleri (TR + EN) | `store/listing.md` |
@@ -36,7 +36,7 @@
 ## 3. Uygulamayı oluşturma
 
 1. Play Console → **Uygulama oluştur (Create app)**.
-2. Ad: `Kelime Kartı: Saatlik Widget` · Varsayılan dil: **Türkçe** · Tür: **Uygulama** · **Ücretsiz**.
+2. Ad: `Kartiko: Kelime Widget'ı` · Varsayılan dil: **Türkçe** · Tür: **Uygulama** · **Ücretsiz**.
 3. Beyanları (Developer Program Policies, ABD ihracat yasaları) onayla.
 
 ## 4. "Uygulamanızı ayarlayın" formları (Gösterge tablosu → App content)
@@ -65,7 +65,7 @@
 
 1. **Test → Kapalı test → Kanal oluştur** (ya da hazır "Alpha" kanalı).
 2. **Test kullanıcıları:** 12+ Gmail adresini e-posta listesi olarak ekle (yedek için 14–15 kişi ekle; biri ayrılırsa süre bozulmasın).
-3. **Yeni sürüm oluştur** → Play Uygulama İmzalama'yı (Play App Signing) kabul et → `KelimeKarti-vNN.aab` dosyasını yükle → sürüm notu yaz → **Yayınla**.
+3. **Yeni sürüm oluştur** → Play Uygulama İmzalama'yı (Play App Signing) kabul et → `Kartiko-vNN.aab` dosyasını yükle → sürüm notu yaz → **Yayınla**.
 4. İnceleme (genelde 1–3 gün) bitince **katılım bağlantısını (opt-in link)** test kullanıcılarına gönder.
 5. Her biri bağlantıdan "Test kullanıcısı ol" deyip Play Store'dan kursun ve **14 gün kaldırmasın**.
 

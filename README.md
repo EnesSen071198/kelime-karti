@@ -1,4 +1,4 @@
-# Kelime Kartı
+# Kartiko
 
 Ana ekranda sürekli yeni İngilizce kelime gösteren widget'lı kelime uygulaması (Android).
 

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Kelime Kartı</string>
-    <string name="widget_name">Kelime Kartı</string>
+    <string name="app_name">Kartiko</string>
+    <string name="widget_name">Kartiko</string>
     <string name="widget_description">Ana ekranında sürekli yeni kelime. Biliyorum ya da Öğreneceğim de.</string>
 </resources>
