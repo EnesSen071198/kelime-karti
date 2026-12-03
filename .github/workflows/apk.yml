@@ -49,12 +49,12 @@ jobs:
           fi
 
       - name: İmzasız AAB'yi sakla (yerelde imzalamak için)
-        run: cp app/build/outputs/bundle/release/app-release.aab "out-unsigned.aab"
+        run: cp app/build/outputs/bundle/release/app-release.aab "out/Kartiko-v${VERSION_CODE}-unsigned.aab"
 
       - uses: actions/upload-artifact@v4
         with:
           name: aab-unsigned
-          path: out-unsigned.aab
+          path: out/*-unsigned.aab
 
       - uses: actions/upload-artifact@v4
         with:
@@ -90,4 +90,6 @@ jobs:
           tag_name: latest
           name: Kartiko (son sürüm)
           prerelease: true
-          files: out/*
+          files: |
+            out/*
+            shots/*.png
