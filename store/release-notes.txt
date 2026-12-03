@@ -1,0 +1,14 @@
+<tr-TR>
+İlk sürüm:
+• Ana ekran widget'ı: sürekli yeni kelime, Biliyorum / Öğreneceğim
+• 2.700+ kelime: sıklık, 19 konu ve A1–C2 seviyeleri
+• Çevrilebilir kelime kartları ve aralıklı tekrar (SM-2)
+• Günlük seri ve günlük hedef
+</tr-TR>
+<en-US>
+First release:
+• Home-screen widget with new words, "I know it" / "I'll learn it"
+• 2,700+ words by frequency, 19 topics and CEFR levels A1–C2
+• Flip cards with spaced repetition (SM-2)
+• Daily streak and goal
+</en-US>
