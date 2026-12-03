@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kelime Kartı</string>
+    <string name="widget_name">Saatlik Kelime</string>
+    <string name="widget_description">Her saat yeni bir kelime. Dokun, anlamını gör.</string>
+</resources>
