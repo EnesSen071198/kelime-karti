@@ -9,6 +9,6 @@ class WordWidgetReceiver : GlanceAppWidgetReceiver() {
 
     override fun onEnabled(context: Context) {
         super.onEnabled(context)
-        WidgetScheduler.scheduleHourly(context)
+        WidgetScheduler.schedule(context)
     }
 }

@@ -8,6 +8,7 @@ import androidx.work.OneTimeWorkRequestBuilder
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
+import com.enes.kelimekarti.data.Settings
 import java.util.concurrent.TimeUnit
 
 class RotateWordWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
@@ -18,14 +19,17 @@ class RotateWordWorker(context: Context, params: WorkerParameters) : CoroutineWo
 }
 
 object WidgetScheduler {
-    private const val HOURLY = "hourly_word_rotation"
+    private const val PERIODIC = "word_rotation"
     private const val NOW = "word_rotation_now"
 
-    fun scheduleHourly(context: Context) {
-        val request = PeriodicWorkRequestBuilder<RotateWordWorker>(1, TimeUnit.HOURS).build()
-        WorkManager.getInstance(context)
-            .enqueueUniquePeriodicWork(HOURLY, ExistingPeriodicWorkPolicy.KEEP, request)
+    /** ⚠️ Android, periyodik işleri en sık 15 dakikada bir çalıştırır. */
+    fun schedule(context: Context, policy: ExistingPeriodicWorkPolicy = ExistingPeriodicWorkPolicy.KEEP) {
+        val minutes = Settings(context).intervalMinutes.toLong().coerceAtLeast(15)
+        val request = PeriodicWorkRequestBuilder<RotateWordWorker>(minutes, TimeUnit.MINUTES).build()
+        WorkManager.getInstance(context).enqueueUniquePeriodicWork(PERIODIC, policy, request)
     }
+
+    fun reschedule(context: Context) = schedule(context, ExistingPeriodicWorkPolicy.UPDATE)
 
     fun refreshNow(context: Context) {
         WorkManager.getInstance(context)

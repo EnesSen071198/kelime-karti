@@ -18,22 +18,29 @@ Ana ekranda her saat yeni bir İngilizce kelime. Aralıklı tekrarla kalıcı ö
 ```
 Kelime ezberlemek için uygulamayı açmayı unutuyor musun? Kelime Kartı kelimeyi sana getirir.
 
-Ana ekran widget'ı her saat yeni bir İngilizce kelime gösterir. Dokun, anlamını ve örnek cümlesini gör. Sonra tek dokunuşla ne kadar hatırladığını işaretle: Bilmiyorum, Zor veya Kolay.
+Ana ekran widget'ı sana sürekli yeni bir İngilizce kelime gösterir. Biliyorsan "Biliyorum" de, bir daha karşına çıkmasın. Bilmiyorsan "Öğreneceğim" de; aralıklı tekrar (SM-2) onu tam unutmak üzereyken tekrar önüne getirsin.
 
-NASIL ÇALIŞIR
-• Her saat yeni kelime: Uygulamayı hiç açmasan bile kelime ana ekranında karşına çıkar.
-• Dokun ve öğren: Kelimeye dokununca anlamı ve örnek cümlesi açılır.
-• Aralıklı tekrar (SM-2): Zorlandığın kelimeler daha sık, iyi bildiklerin daha seyrek gelir. Böylece zamanını bildiğin kelimelere harcamazsın.
-• Kendi listen: Quizlet dışa aktarma, CSV veya basit metin dosyasından kelime listeni içe aktar.
-• Hazır liste: YDS / e-YDS sınavlarında sık çıkan 72 akademik kelimeyle hemen başla.
+ÖNE ÇIKANLAR
+• Ana ekranda sürekli kelime: Uygulamayı açmasan bile widget 15 dakikadan 2 saate kadar seçtiğin aralıkla kelime değiştirir.
+• Biliyorum / Öğreneceğim: Tek dokunuşla karar ver, widget hemen sıradaki kelimeye geçsin.
+• Çevrilebilir kelime kartları: Ön yüzde kelime, arka yüzde Türkçe anlamı ve örnek cümle.
+• 2.700+ kelime, üç farklı şekilde düzenli:
+  – Sıklık: En çok kullanılan 100, 200, 500, 1000, 2000 kelime
+  – Konu: İnsan, Hayvanlar, Yemek, Ev, Seyahat, İş, Eğitim, Teknoloji ve daha fazlası (19 konu)
+  – Seviye: A1, A2, B1, B2, C1, C2
+• Günlük seri: Her gün en az bir kelime çalış, seri büyüsün. Seri widget'ta da görünür.
+• Günlük hedef: 5, 10, 20 veya 30 kelimelik hedef belirle.
+• Kendi listen: Quizlet dışa aktarma, CSV veya basit metin dosyasından kelime listeni ekle.
 
 KİMLER İÇİN
 • YDS, e-YDS, YÖKDİL ve IELTS'e hazırlananlar
-• Kelime hazinesini günlük rutinine yaymak isteyen herkes
+• İngilizce kelime hazinesini günlük rutinine yaymak isteyen herkes
 
 GİZLİLİK
 • Hesap gerekmez, reklam yok.
 • İnternet izni yok: verilerin yalnızca telefonunda kalır.
+
+Kaynaklar: CEFR-J Wordlist (Tono, TUFS), Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0), wordfreq (CC BY-SA 4.0).
 ```
 
 **Uygulama kategorisi:** Eğitim (Education)
@@ -48,19 +55,20 @@ Kelime Kartı: Hourly Word
 
 **Short description**
 ```
-A new English word on your home screen every hour, with spaced repetition.
+English words on your home screen all day. Know it or learn it with SM-2.
 ```
 
 **Full description**
 ```
 Forget to open your flashcard app? Kelime Kartı brings the word to you.
 
-The home-screen widget shows a new English word every hour. Tap to reveal the meaning and an example sentence, then rate how well you knew it: Don't know, Hard or Easy.
+The home-screen widget keeps showing new English words. Tap "I know it" to skip, or "I'll learn it" to add it to spaced repetition (SM-2).
 
-• New word every hour, even if you never open the app
-• Spaced repetition (SM-2): hard words come back sooner, easy ones later
+• Words on your home screen every 15 min to 2 h, even if you never open the app
+• Flip cards: word on the front, Turkish meaning and example on the back
+• 2,700+ words by frequency (top 100 to 2000), 19 topics and CEFR levels A1–C2
+• Daily streak and daily goal, shown on the widget too
 • Import your own lists from Quizlet export, CSV or plain text
-• Starter list of 72 academic words for YDS / e-YDS
 • No account, no ads, no internet permission: your data stays on your phone
 ```
 

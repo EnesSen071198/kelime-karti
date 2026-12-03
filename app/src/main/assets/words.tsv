@@ -1,0 +1,2786 @@
+# word	meaning_tr	pos	cefr	topic	freq_rank	example
+not	değil	adv	A1	so	1	
+can	-ebilmek; teneke kutu	n	A1	fi	2	
+will	-ecek (gelecek); irade, vasiyet	n	A1	fi	3	
+just	sadece; az önce; adil	adv	A1	so	4	
+like	gibi; sevmek, hoşlanmak	v	A1	fi	5	
+out	dışarı, dışarıda	adv	A1	so	6	
+there	orada, oraya	adv	A1	so	7	
+time	zaman; kez	n,v	A1	zs	8	
+get	almak, elde etmek; olmak	v	A1	fi	9	
+new	yeni	adj	A1	si	10	
+people	insanlar	n	A1	in	11	
+how	nasıl	adv	A1	so	12	
+also	ayrıca, de/da	adv	A1	so	13	
+good	iyi	adj,n	A1	si	14	
+only	sadece; tek	adj,adv	A1	so	15	
+first	ilk; önce	adj,adv	A1	zs	16	
+know	bilmek, tanımak	v	A1	fi	17	
+see	görmek	v	A1	fi	18	
+make	yapmak, üretmek; marka	n,v	A1	fi	19	
+think	düşünmek	v	A1	fi	20	
+then	sonra; o zaman	adv	A1	zs	21	
+back	geri; sırt; desteklemek	adj,adv,n,v	A1	so	22	
+want	istemek	n,v	A1	fi	23	
+go	gitmek	n,v	A1	fi	24	
+well	iyi; kuyu	adj,adv	A1	si	25	
+way	yol; yöntem	n	A1	so	26	
+very	çok	adj,adv	A1	so	27	
+even	bile; düz, çift (sayı)	adj,adv	A2	so	28	
+here	burada, buraya	adv	A1	so	29	
+need	ihtiyaç; ihtiyaç duymak	n,v	A1	fi	30	
+really	gerçekten	adv	A1	so	31	
+right	doğru; sağ; hak	adj,adv,n	A1	si	32	
+work	iş; çalışmak	n,v	A1	is	33	
+year	yıl	n	A1	zs	34	
+being	varlık, canlı	n	A2	so	35	
+day	gün	n	A1	zs	36	
+too	de/da; fazla, çok	adv	A1	so	37	
+off	kapalı; uzak	adj,adv	A1	so	38	
+why	neden	adv	A1	so	39	
+still	hâlâ; durgun	adj,adv	A1	so	40	
+take	almak, götürmek	n,v	A1	fi	41	
+make-up	makyaj	n	A2	gi	42	
+never	asla, hiç	adv	A1	zs	43	
+life	hayat	n	A1	in	44	
+say	söylemek	n,v	A1	fi	45	
+world	dünya	n	A1	to	46	
+down	aşağı	adj,adv	A1	so	47	
+great	harika; büyük	adj	A1	si	48	
+last	son; sürmek	adv,v	A2	zs	49	
+while	-iken; süre	n	A2	zs	50	
+best	en iyi	adj,adv	A1	si	51	
+love	sevgi, aşk; sevmek	n,v	A1	du	52	
+man	adam, erkek; insan	n,v	A1	in	53	
+home	ev, yuva	adv,n	A1	ev	54	
+long	uzun	adj,adv	A1	si	55	
+look	bakmak; görünüş	n,v	A1	fi	56	
+use	kullanmak; kullanım	n,v	A1	fi	57	
+same	aynı	adj,adv	A1	si	58	
+used	kullanılmış; alışkın	adj	A2	si	59	
+come	gelmek	v	A1	fi	60	
+part	parça, bölüm	n,v	A2	so	61	
+state	durum; devlet, eyalet; belirtmek	adj,n,v	A2	to	62	
+always	her zaman	adv	A1	zs	63	
+better	daha iyi	adj,adv	A1	si	64	
+find	bulmak	v	A1	fi	65	
+help	yardım; yardım etmek	n,v	A1	fi	66	
+high	yüksek	adj,adv	A1	si	67	
+little	küçük; az	adj,adv	A1	si	68	
+old	yaşlı, eski	adj	A1	si	69	
+own	kendi; sahip olmak	adj,v	A1	fi	70	
+game	oyun, maç	n	A1	sa	71	
+thing	şey	n	A1	so	72	
+give	vermek	v	A1	fi	73	
+house	ev	n,v	A1	ev	74	
+place	yer; yerleştirmek	n,v	A1	se	75	
+school	okul	n	A1	eg	76	
+again	tekrar	adv	A1	zs	77	
+end	son; bitirmek	n,v	A1	zs	78	
+found	kurmak (şirket vb.)	v	B2	is	79	
+show	göstermek; gösteri	n,v	A1	fi	80	
+big	büyük	adj	A1	si	81	
+feel	hissetmek	n,v	A1	du	82	
+sure	emin	adj,adv	A1	du	83	
+team	takım, ekip	n	A1	sa	84	
+ever	hiç (soru); her zaman	adv	A2	zs	85	
+family	aile	n	A1	in	86	
+keep	tutmak, saklamak; sürdürmek	v	A1	fi	87	
+part-time	yarı zamanlı	adj,adv	B1	is	88	
+please	lütfen; memnun etmek	adv,v	A1	du	89	
+put	koymak	v	A1	fi	90	
+money	para	n	A1	is	91	
+free	özgür; ücretsiz	adj,adv,v	A1	si	92	
+second	ikinci; saniye	adj,adv,n	A1	zs	93	
+away	uzakta, uzağa	adv	A1	so	94	
+left	sol; kalan	adj,adv,n	A1	so	95	
+number	sayı, numara	n	A1	zs	96	
+city	şehir	n	A1	se	97	
+lot	çok; arsa	adv,n	A1	so	98	
+name	isim; adlandırmak	n,v	A1	in	99	
+night	gece	n	A1	zs	100	
+play	oynamak; oyun (tiyatro)	n,v	A1	sa	101	
+company	şirket; arkadaşlık	n	A2	is	102	
+let	izin vermek, bırakmak	v	A1	fi	103	
+real	gerçek	adj,adv	A1	si	104	
+different	farklı	adj	A1	si	105	
+set	takım, set; koymak, kurmak	n,v	A1	fi	106	
+thought	düşünce	n	A2	so	107	
+however	ancak, bununla birlikte	adv	A2	so	108	
+god	tanrı	n	B2	to	109	
+government	hükümet	n	A2	to	110	
+group	grup	n,v	A1	in	111	
+public	kamu; halka açık	adj,n	A2	to	112	
+top	üst; zirve	adj,n	A1	so	113	
+business	iş, ticaret	n	A1	is	114	
+care	bakım, özen; önemsemek	n,v	A1	vu	115	
+start	başlamak; başlangıç	n,v	A1	fi	116	
+system	sistem	n	A2	tm	117	
+week	hafta	n	A1	zs	118	
+already	zaten, çoktan	adv	A1	zs	119	
+case	durum; dava; kutu	n	A1	so	120	
+person	kişi	n	A1	in	121	
+today	bugün	adv,n	A1	zs	122	
+change	değişiklik; değiştirmek	n,v	A1	fi	123	
+full	dolu, tam	adj	A1	si	124	
+live	yaşamak; canlı	adj,v	A1	fi	125	
+point	nokta; puan; göstermek	n,v	A1	so	126	
+read	okumak	v	A1	eg	127	
+so-called	sözde, sözüm ona	adj	B2	si	128	
+bad	kötü	adj	A1	si	129	
+hard	zor; sert; sıkı	adj,adv	A1	si	130	
+mean	anlamına gelmek; cimri	adj,n,v	A1	fi	131	
+support	destek; desteklemek	n,v	A2	fi	132	
+tell	anlatmak, söylemek	v	A1	fi	133	
+music	müzik	n	A1	sa	134	
+power	güç; enerji	n	A2	so	135	
+stop	durmak; durak	n,v	A1	fi	136	
+water	su; sulamak	n,v	A1	ye	137	
+believe	inanmak	v	A1	du	138	
+call	aramak, çağırmak; arama	n,v	A1	fi	139	
+head	baş, kafa; yönelmek	n,v	A1	vu	140	
+national	ulusal	adj	A2	to	141	
+small	küçük	adj	A1	si	142	
+white	beyaz	adj,n	A1	si	143	
+far	uzak	adj,adv	A2	se	144	
+job	iş, meslek	n	A1	is	145	
+side	taraf, yan	n	A1	so	146	
+try	denemek	n,v	A1	fi	147	
+yes	evet	adv	A1	so	148	
+actually	aslında	adv	A2	so	149	
+later	daha sonra	adj,adv	A1	zs	150	
+line	çizgi; sıra; hat	n,v	A1	so	151	
+order	sipariş; düzen; emir	n,v	A1	is	152	
+party	parti; eğlence	n	A1	to	153	
+run	koşmak; yönetmek	n,v	A1	fi	154	
+service	hizmet	n,v	B1	is	155	
+country	ülke; kırsal	n	A2	to	156	
+open	açık; açmak	adj,v	A1	fi	157	
+season	mevsim; sezon	n	B1	do	158	
+thank	teşekkür etmek	v	A1	du	159	
+full-time	tam zamanlı	adj,adv	B1	is	160	
+general	genel; general	adj,n	B1	so	161	
+united	birleşik	adj	B2	to	162	
+trying	yorucu, zorlu	adj	C1	si	163	
+area	alan, bölge	n	A2	se	164	
+black	siyah	adj,n	A1	si	165	
+following	aşağıdaki, sonraki	adj	A1	so	166	
+good-looking	yakışıklı, güzel	adj	A2	in	167	
+law	hukuk, kanun	n	A2	to	168	
+together	birlikte	adv	A1	in	169	
+war	savaş	n	A1	to	170	
+whole	bütün, tüm	adj,n	A2	si	171	
+car	araba	n	A1	se	172	
+face	yüz; yüzleşmek	n,v	A1	vu	173	
+kind	nazik; tür	adj,n	A1	du	174	
+maybe	belki	adv	A1	so	175	
+president	başkan, cumhurbaşkanı	n	B1	to	176	
+story	hikâye	n	A1	sa	177	
+working	çalışan; işleyen	adj	B1	is	178	
+course	kurs, ders; seyir	n	A1	eg	179	
+health	sağlık	n	A1	vu	180	
+hope	umut; ummak	n,v	A1	du	181	
+important	önemli	adj	A1	si	182	
+means	araç, yöntem	n	B2	so	183	
+news	haber	n	A1	tm	184	
+able	yapabilen, yetenekli	adj	B1	si	185	
+book	kitap; rezervasyon yapmak	n,v	A1	eg	186	
+early	erken	adj,adv	A1	zs	187	
+information	bilgi	n	A1	tm	188	
+local	yerel	adj	A2	to	189	
+post	gönderi; postalamak	n,v	A1	tm	190	
+thanks	teşekkürler	n	A1	du	191	
+video	video	n	A1	tm	192	
+young	genç	adj	A1	in	193	
+ago	önce (zaman)	adv	A1	zs	194	
+social	sosyal	adj	A1	to	195	
+talk	konuşmak; konuşma	n,v	A1	fi	196	
+court	mahkeme; kort	n	A2	to	197	
+fact	gerçek, olgu	n	A2	so	198	
+given	belirli, verilmiş	adj	A2	so	199	
+half	yarım, yarı	adv,n	A1	zs	200	
+hand	el; uzatmak	n,v	A1	vu	201	
+level	seviye; düz	adj,n,v	A2	so	202	
+mind	akıl, zihin; aldırmak	n,v	A1	du	203	
+often	sık sık	adv	A1	zs	204	
+single	tek; bekâr	adj,n	A2	in	205	
+become	olmak, haline gelmek	v	A1	fi	206	
+body	vücut	n	A1	vu	207	
+control	kontrol; kontrol etmek	n,v	A2	fi	208	
+death	ölüm	n	A2	vu	209	
+food	yiyecek	n	A1	ye	210	
+guy	adam, herif	n	A1	in	211	
+office	ofis	n	A1	is	212	
+pay	ödemek; maaş	n,v	A1	is	213	
+problem	sorun	n	A1	so	214	
+south	güney	adj,adv,n	A2	se	215	
+true	doğru, gerçek	adj	A1	si	216	
+almost	neredeyse	adv	A1	so	217	
+history	tarih	n	A1	eg	218	
+known	bilinen	adj	B2	si	219	
+large	büyük, geniş	adj	A1	si	220	
+lost	kayıp	adj	A2	si	221	
+research	araştırma; araştırmak	n,v	A2	eg	222	
+room	oda; yer	n,v	A1	ev	223	
+university	üniversite	n	A2	eg	224	
+win	kazanmak	n,v	A1	sa	225	
+wrong	yanlış	adj,adv	A1	si	226	
+else	başka	adv	A1	so	227	
+girl	kız	n	A1	in	228	
+matter	mesele; önemli olmak; madde	n,v	A1	so	229	
+pretty	güzel; oldukça	adj,adv	A1	si	230	
+remember	hatırlamak	v	A1	fi	231	
+air	hava	n	A2	do	232	
+bit	parça, biraz	n	A2	so	233	
+friend	arkadaş	n	A1	in	234	
+hit	vurmak; çarpmak; hit	n,v	A2	fi	235	
+nice	hoş, güzel	adj	A1	si	236	
+probably	muhtemelen	adv	A2	so	237	
+understand	anlamak	v	A2	fi	238	
+yeah	evet (gündelik)	adv	A2	so	239	
+class	sınıf; ders	n,v	A1	eg	240	
+close	kapatmak; yakın	adj,v	A1	fi	241	
+idea	fikir	n	A1	so	242	
+international	uluslararası	adj	A2	to	243	
+past	geçmiş	adj,adv	A1	zs	244	
+possible	mümkün	adj	A2	si	245	
+cause	neden; neden olmak	n,v	A2	so	246	
+due	beklenen; vadesi gelmiş; -den dolayı	adj	A1	so	247	
+happy	mutlu	adj	A1	du	248	
+human	insan	adj,n	A2	in	249	
+move	taşınmak, hareket etmek	n,v	A1	fi	250	
+question	soru; sorgulamak	n,v	A1	eg	251	
+series	dizi	n	B1	tm	252	
+wait	beklemek	n,v	A1	fi	253	
+woman	kadın	n	A1	in	254	
+ask	sormak; istemek	v	A1	fi	255	
+community	topluluk	n	B2	to	256	
+data	veri	n	B2	tm	257	
+late	geç	adj,adv	A1	zs	258	
+leave	ayrılmak; bırakmak; izin	n,v	A1	fi	259	
+north	kuzey	adj,adv,n	A2	se	260	
+saw	testere; testereyle kesmek	n,v	A1	ev	261	
+special	özel	adj	A1	si	262	
+watch	izlemek; kol saati	n,v	A1	fi	263	
+future	gelecek	adj,n	A1	zs	264	
+light	ışık; hafif; yakmak	adj,n,v	A1	do	265	
+low	alçak, düşük	adj,adv	A2	si	266	
+morning	sabah	n	A1	zs	267	
+police	polis	n	A2	to	268	
+short	kısa	adj,adv,n	A1	si	269	
+stay	kalmak	n,v	A1	fi	270	
+age	yaş; çağ	n	A1	zs	271	
+buy	satın almak	v	A1	is	272	
+deal	anlaşma; ilgilenmek	n,v	A2	is	273	
+rather	oldukça; -den ziyade	adv	A2	so	274	
+reason	sebep	n	A1	so	275	
+red	kırmızı	adj,n	A1	si	276	
+report	rapor; bildirmek	n,v	A2	tm	277	
+soon	yakında	adv	A1	zs	278	
+third	üçüncü	adj	A2	zs	279	
+turn	dönmek; sıra	n,v	A1	fi	280	
+check	kontrol etmek; çek; hesap	n,v	A1	fi	281	
+development	gelişme	n	B1	is	282	
+form	form; biçim; oluşturmak	n,v	A1	so	283	
+further	daha ileri; ayrıca	adj,adv	A2	so	284	
+heart	kalp	n	A1	vu	285	
+act	davranmak; eylem; yasa	n,v	A2	fi	286	
+child	çocuk	n	A1	in	287	
+fire	ateş, yangın; kovmak	n,v	A1	do	288	
+fun	eğlence; eğlenceli	adj,n	A1	sa	289	
+living	geçim; yaşayan	adj,n	A1	in	290	
+major	büyük, önemli; ana dal	adj,n	A2	si	291	
+media	medya	n	B2	tm	292	
+phone	telefon; telefon etmek	n,v	A1	tm	293	
+right-hand	sağ taraftaki	adj	A2	so	294	
+well-known	tanınmış, ünlü	adj	A2	si	295	
+art	sanat	n	A1	sa	296	
+building	bina	n	A1	se	297	
+easy	kolay	adj	A1	si	298	
+market	pazar, piyasa	n,v	A2	is	299	
+near	yakın	adj,adv	A1	se	300	
+plan	plan; planlamak	n,v	A1	fi	301	
+political	siyasi	adj	A2	to	302	
+quite	oldukça	adv	A2	so	303	
+west	batı	adj,adv,n	A2	se	304	
+available	mevcut, uygun	adj	B1	si	305	
+education	eğitim	n	A2	eg	306	
+final	son; final	adj,n	A2	zs	307	
+former	eski, önceki	adj	B1	si	308	
+front	ön	adj,n	A1	so	309	
+list	liste; listelemek	n,v	A1	so	310	
+ready	hazır	adj	A1	si	311	
+sometimes	bazen	adv	B1	zs	312	
+son	oğul	n	A1	in	313	
+street	sokak, cadde	n	A1	se	314	
+bring	getirmek	v	A1	fi	315	
+college	üniversite, yüksekokul	n	A1	eg	316	
+current	güncel; akıntı	adj	B1	zs	317	
+example	örnek	n	A1	eg	318	
+experience	deneyim; yaşamak	n,v	A2	so	319	
+meet	tanışmak, buluşmak	v	A1	in	320	
+program	program	n,v	A1	tm	321	
+type	tür; yazmak (klavye)	n,v	A1	tm	322	
+baby	bebek	n	A1	in	323	
+chance	şans, fırsat	n	A2	so	324	
+father	baba	n	A1	in	325	
+march	yürüyüş; yürümek (tören); mart	n,v	B1	to	326	
+process	süreç; işlemek	n,v	B1	is	327	
+song	şarkı	n	A1	sa	328	
+study	ders çalışmak; araştırma	n,v	A1	eg	329	
+word	kelime	n	A1	eg	330	
+action	eylem, hareket	n	A1	so	331	
+clear	açık, net; temizlemek	adj,v	A2	si	332	
+month	ay (takvim)	n	A1	zs	333	
+outside	dışarı, dış	adj,adv,n	A1	se	334	
+self	benlik, kendi	n	A1	du	335	
+board	tahta; kurul; binmek	n,v	A1	is	336	
+cost	maliyet; mal olmak	n,v	A2	is	337	
+cut	kesmek; kesik	n,v	A1	fi	338	
+field	tarla; alan	n	A1	do	339	
+instead	onun yerine	adv	A2	so	340	
+main	ana, temel	adj	B1	si	341	
+moment	an	n	A1	zs	342	
+mother	anne	n	A1	in	343	
+road	yol	n	A2	se	344	
+town	kasaba	n	A1	se	345	
+department	bölüm, departman	n	B1	is	346	
+energy	enerji	n	B2	tm	347	
+fight	kavga; savaşmak	n,v	A1	to	348	
+fine	iyi; ince; para cezası	adj,adv,n,v	A1	si	349	
+force	güç, kuvvet; zorlamak	n,v	A2	to	350	
+hear	duymak	v	A1	fi	351	
+issue	konu, sorun; yayımlamak	n,v	A2	so	352	
+price	fiyat	n,v	A1	is	353	
+rest	dinlenmek; geri kalan	n,v	B1	vu	354	
+running	koşu	n	A2	sa	355	
+space	uzay; boşluk	n	A2	eg	356	
+summer	yaz	n	A1	do	357	
+term	terim; dönem	n	B1	eg	358	
+wife	eş (kadın)	n	A1	in	359	
+beautiful	güzel	adj	A1	si	360	
+date	tarih; flört etmek	n,v	A1	zs	361	
+land	kara, arazi; inmek	n,v	A2	do	362	
+miss	özlemek; kaçırmak	v	A1	du	363	
+project	proje	n,v	B2	is	364	
+sex	cinsiyet; cinsellik	n	B1	in	365	
+shot	atış; çekim; iğne	n	A2	sa	366	
+site	alan, yer; site	n	A1	se	367	
+strong	güçlü	adj	A1	si	368	
+account	hesap; açıklamak	n,v	A2	is	369	
+especially	özellikle	adv	A2	so	370	
+include	içermek	v	A2	fi	371	
+period	dönem; nokta	n	A1	zs	372	
+position	konum; pozisyon	n	A2	is	373	
+record	kayıt; kaydetmek; rekor	n,v	A2	tm	374	
+similar	benzer	adj	A2	si	375	
+total	toplam	adj,n	B1	zs	376	
+above	yukarıda, üstünde	adj,adv	A1	so	377	
+club	kulüp	n	A1	sa	378	
+common	yaygın, ortak	adj	A2	si	379	
+film	film; çekmek	n,v	A2	sa	380	
+lead	liderlik etmek; kurşun	adj,n,v	A2	is	381	
+left-hand	sol taraftaki	adj	A2	so	382	
+likely	muhtemel	adj	A2	si	383	
+military	askeri; ordu	adj	A2	to	384	
+perfect	mükemmel; mükemmelleştirmek	adj,v	A2	si	385	
+personal	kişisel	adj	A1	in	386	
+second-hand	ikinci el	adj,adv	B1	is	387	
+security	güvenlik	n	B1	to	388	
+share	paylaşmak; hisse	n,v	A1	fi	389	
+center	merkez	n	A2	se	390	
+county	ilçe, kontluk	n	B1	to	391	
+couple	çift; birkaç	n	A2	in	392	
+dead	ölü	adj	A2	vu	393	
+happen	olmak, meydana gelmek	v	A1	fi	394	
+hard-working	çalışkan	adj	B1	du	395	
+hold	tutmak; düzenlemek	n,v	A1	fi	396	
+industry	sanayi, endüstri	n	B1	is	397	
+inside	içeri, iç	adj,adv,n	A1	se	398	
+online	çevrimiçi	adj,adv	A2	tm	399	
+out-of-date	eski, modası geçmiş	adj	B1	si	400	
+player	oyuncu	n	A1	sa	401	
+private	özel	adj	A2	si	402	
+return	dönmek; iade etmek	n,v	A2	fi	403	
+sense	duyu; anlam; sezmek	n,v	A2	du	404	
+star	yıldız	n,v	A1	eg	405	
+test	test, sınav; denemek	n,v	A1	eg	406	
+up-to-date	güncel	adj	B1	tm	407	
+view	görüş; manzara; görmek	n,v	A2	so	408	
+break	kırmak; mola	n,v	A1	fi	409	
+event	olay, etkinlik	n	A1	sa	410	
+hour	saat	n	A1	zs	411	
+member	üye	n	A2	in	412	
+middle	orta	adj,n	A1	so	413	
+present	hediye; şimdiki; sunmak	adj,n,v	A1	zs	414	
+result	sonuç; sonuçlanmak	n,v	A1	so	415	
+sorry	üzgün; özür dilerim	adj	A1	du	416	
+training	eğitim, antrenman	n	A2	eg	417	
+wish	dilek; dilemek	n,v	A1	du	418	
+answer	cevap; cevaplamak	n,v	A1	eg	419	
+boy	erkek çocuk	n	A1	in	420	
+design	tasarım; tasarlamak	n,v	A1	sa	421	
+finally	sonunda	adv	A2	zs	422	
+gold	altın	adj,n	A1	is	423	
+guess	tahmin; tahmin etmek	n,v	A1	fi	424	
+interest	ilgi; faiz	n,v	A2	du	425	
+king	kral	n	A1	to	426	
+learn	öğrenmek	v	A1	eg	427	
+policy	politika	n	B1	to	428	
+society	toplum	n	A2	to	429	
+alone	yalnız	adj,adv	A1	du	430	
+average	ortalama	adj,n	A2	zs	431	
+bank	banka; kıyı	n,v	A1	is	432	
+certain	kesin, belirli	adj	A2	si	433	
+church	kilise	n	A1	to	434	
+east	doğu	adj,adv,n	A2	se	435	
+hot	sıcak	adj	A1	si	436	
+medical	tıbbi	adj	A2	vu	437	
+movie	film	n	A1	sa	438	
+original	orijinal	adj,n	A2	si	439	
+park	park; park etmek	n,v	A1	se	440	
+performance	performans	n	A2	sa	441	
+press	basın; basmak	n,v	B1	tm	442	
+role	rol	n	A1	sa	443	
+worth	değer	adj	B1	is	444	
+bill	fatura; yasa tasarısı	n,v	A2	is	445	
+cool	serin; havalı	adj,v	A1	si	446	
+director	yönetmen; müdür	n	A2	is	447	
+exactly	tam olarak	adv	A2	so	448	
+face-to-face	yüz yüze	adj	B1	in	449	
+ground	yer, zemin	n,v	A1	do	450	
+meeting	toplantı	n	A1	is	451	
+provide	sağlamak	v	A2	fi	452	
+relationship	ilişki	n	B1	in	453	
+sound	ses; sağlam	adj,n,v	A2	so	454	
+source	kaynak	n	A2	eg	455	
+usually	genellikle	adv	A1	zs	456	
+value	değer; değer vermek	n,v	A2	is	457	
+evidence	kanıt	n	A2	to	458	
+follow	takip etmek	v	A2	fi	459	
+official	resmi; yetkili	adj,n	A2	to	460	
+production	üretim	n	A2	is	461	
+rate	oran; değerlendirmek	n,v	A2	is	462	
+reading	okuma	n	A1	eg	463	
+round	yuvarlak; tur	adj,adv,n,v	A2	so	464	
+save	kurtarmak; biriktirmek	v	A1	fi	465	
+stand	ayakta durmak; dayanmak	n,v	A1	fi	466	
+stuff	şey, eşya	n,v	A2	ev	467	
+tax	vergi	n	B1	is	468	
+amount	miktar	n	B1	zs	469	
+blue	mavi	adj,n	A1	si	470	
+drive	araba sürmek	n,v	A1	se	471	
+eat	yemek yemek	v	A1	ye	472	
+fall	düşmek; sonbahar	n,v	A2	fi	473	
+fast	hızlı	adj,adv	A1	si	474	
+federal	federal	adj	B2	to	475	
+feeling	duygu	n	A1	du	476	
+green	yeşil	adj,n	A1	si	477	
+league	lig	n	B1	sa	478	
+long-term	uzun vadeli	adj	B2	zs	479	
+management	yönetim	n	B1	is	480	
+match	maç; eşleşmek; kibrit	n,v	A1	sa	481	
+model	model	adj,n,v	A2	so	482	
+picture	resim	n,v	A1	sa	483	
+size	boyut, beden	n	A1	zs	484	
+step	adım	n,v	A1	so	485	
+trust	güven; güvenmek	n,v	A2	du	486	
+central	merkezi	adj	B1	si	487	
+forward	ileri	adv	A2	so	488	
+key	anahtar; kilit	adj,n	A1	ev	489	
+mom	anne (gündelik)	n	A1	in	490	
+page	sayfa	n	A1	eg	491	
+paid	ücretli	adj	B1	is	492	
+range	aralık; yelpaze	n,v	A2	zs	493	
+review	inceleme; gözden geçirmek	n,v	A1	eg	494	
+science	bilim	n	A1	eg	495	
+trade	ticaret	n,v	A2	is	496	
+various	çeşitli	adj	B1	si	497	
+attention	dikkat	n	A2	eg	498	
+brother	erkek kardeş	n	A1	in	499	
+character	karakter	n	A1	du	500	
+chief	şef; baş	adj,n	B1	is	501	
+cup	fincan; kupa	n	A1	ev	502	
+football	futbol	n	A1	sa	503	
+hate	nefret; nefret etmek	n,v	A2	du	504	
+lower	indirmek	v	B2	fi	505	
+natural	doğal	adj	A2	do	506	
+property	mülk; özellik	n	B1	is	507	
+quality	kalite	adj,n	A2	si	508	
+send	göndermek	v	A2	fi	509	
+style	tarz, stil	n	A2	gi	510	
+vote	oy; oy vermek	n,v	A1	to	511	
+amazing	harika, şaşırtıcı	adj	B1	si	512	
+blood	kan	n	A2	vu	513	
+complete	tam; tamamlamak	adj,v	A2	fi	514	
+dog	köpek	n	A1	hy	515	
+economic	ekonomik	adj	B1	is	516	
+hell	cehennem	n	B2	to	517	
+involved	ilgili, dahil	adj	B1	si	518	
+language	dil	n	A1	eg	519	
+oil	yağ; petrol	n	A2	tm	520	
+related	ilgili	adj	B2	si	521	
+serious	ciddi	adj	B1	si	522	
+stage	sahne; aşama	n	A1	sa	523	
+title	başlık; unvan	n	A2	eg	524	
+add	eklemek	v	A1	fi	525	
+article	makale	n	A1	tm	526	
+attack	saldırı; saldırmak	n,v	A2	to	527	
+damn	lanet	adj,adv	B2	so	528	
+decision	karar	n	B1	so	529	
+enjoy	zevk almak	v	A1	du	530	
+entire	bütün	adj	B1	si	531	
+kill	öldürmek	v	A1	to	532	
+perhaps	belki	adv	A2	so	533	
+poor	fakir; zavallı	adj	A1	si	534	
+release	serbest bırakmak; yayımlamak	n,v	A2	tm	535	
+situation	durum	n	A2	so	536	
+technology	teknoloji	n	A1	tm	537	
+website	web sitesi	n	A2	tm	538	
+written	yazılı	adj	B1	eg	539	
+choice	seçim, tercih	n	A2	so	540	
+code	kod	n	A1	tm	541	
+continue	devam etmek	v	A2	fi	542	
+council	konsey, meclis	n	B1	to	543	
+cover	kapak; örtmek	n,v	A1	fi	544	
+currently	şu anda	adv	B1	zs	545	
+door	kapı	n	A1	ev	546	
+election	seçim	n	B1	to	547	
+financial	mali, finansal	adj	B1	is	548	
+foreign	yabancı	adj	A1	to	549	
+hair	saç	n	A1	vu	550	
+increase	artış; artırmak	n,v	A2	fi	551	
+legal	yasal	adj	B1	to	552	
+lose	kaybetmek	v	A2	fi	553	
+pick	seçmek; toplamak	n,v	A1	fi	554	
+race	yarış; ırk	n,v	B1	sa	555	
+seem	görünmek	v	A2	fi	556	
+sign	işaret; imzalamak	n,v	A1	so	557	
+simple	basit	adj	A2	si	558	
+simply	sadece; basitçe	adv	A2	so	559	
+staff	personel	n	A2	is	560	
+super	süper	adj	A1	si	561	
+union	birlik; sendika	n	B1	to	562	
+walk	yürümek; yürüyüş	n,v	A1	fi	563	
+bed	yatak	n	A1	ev	564	
+career	kariyer	n	B1	is	565	
+crazy	çılgın, deli	adj	A2	du	566	
+daily	günlük	adj,adv	A2	zs	567	
+daughter	kız evlat	n	A1	in	568	
+die	ölmek	v	A2	vu	569	
+difficult	zor	adj	A1	si	570	
+figure	rakam; şekil; çözmek	n,v	A2	zs	571	
+hospital	hastane	n	A1	vu	572	
+loss	kayıp	n	B1	so	573	
+modern	modern	adj	A2	si	574	
+paper	kâğıt; gazete	n	A1	ev	575	
+popular	popüler	adj	A2	si	576	
+safe	güvenli; kasa	adj	A2	si	577	
+version	sürüm	n	B2	tm	578	
+voice	ses	n,v	A2	in	579	
+well-paid	iyi maaşlı	adj	B2	is	580	
+writing	yazı, yazma	n	A2	eg	581	
+army	ordu	n	B1	to	582	
+earth	dünya; toprak	n	A2	do	583	
+forget	unutmak	v	A1	fi	584	
+goal	hedef; gol	n	A1	sa	585	
+huge	devasa	adj	B1	si	586	
+listen	dinlemek	v	A1	fi	587	
+practice	pratik; uygulamak	n,v	A1	eg	588	
+sea	deniz	n	A1	do	589	
+sir	efendim, beyefendi	n	A1	in	590	
+son-in-law	damat	n	B2	in	591	
+success	başarı	n	A2	is	592	
+access	erişim; erişmek	n,v	B1	tm	593	
+base	temel; üs	n,v	A2	so	594	
+deep	derin	adj,adv	A2	si	595	
+father-in-law	kayınpeder	n	B2	in	596	
+mark	işaret; not; işaretlemek	n,v	A2	eg	597	
+missing	kayıp, eksik	adj	A2	si	598	
+offer	teklif; teklif etmek	n,v	A2	is	599	
+pass	geçmek; paso	n,v	A2	fi	600	
+professional	profesyonel	adj,n	A2	is	601	
+risk	risk	n,v	B1	is	602	
+self-service	self servis	adj	B1	ye	603	
+sleep	uyku; uyumak	n,v	A1	vu	604	
+table	masa; tablo	n	A1	ev	605	
+truth	gerçek, hakikat	n	A2	so	606	
+ball	top	n	A1	sa	607	
+box	kutu	n	A1	ev	608	
+build	inşa etmek	v	A1	fi	609	
+card	kart	n	A1	ev	610	
+dark	karanlık	adj	A1	si	611	
+district	bölge, ilçe	n	B1	se	612	
+mine	benimki; maden	n	A1	is	613	
+minister	bakan	n	B2	to	614	
+note	not; not almak	n,v	A1	eg	615	
+percent	yüzde	n	B1	zs	616	
+piece	parça	n	A1	so	617	
+recent	yakın zamandaki	adj	A2	zs	618	
+straight	düz; doğrudan	adj,adv	A1	si	619	
+visit	ziyaret; ziyaret etmek	n,v	A1	se	620	
+wall	duvar	n	A1	ev	621	
+culture	kültür	n	A1	sa	622	
+growth	büyüme	n	B1	is	623	
+married	evli	adj	A2	in	624	
+mother-in-law	kayınvalide	n	B2	in	625	
+officer	memur; subay	n	A1	to	626	
+pain	acı, ağrı	n	B1	vu	627	
+respect	saygı; saygı duymak	n,v	B1	du	628	
+response	yanıt, tepki	n	A2	so	629	
+river	nehir	n	A1	do	630	
+rock	kaya; rock müzik	n,v	A2	do	631	
+speak	konuşmak	v	A1	fi	632	
+specific	belirli, özel	adj	A2	si	633	
+standard	standart	adj,n	B1	si	634	
+tonight	bu gece	adv,n	A1	zs	635	
+well-built	yapılı, iri	adj	B2	vu	636	
+write	yazmak	v	A1	eg	637	
+mark-up	kâr payı	n	C1	is	638	
+album	albüm	n	A1	sa	639	
+century	yüzyıl	n	A2	zs	640	
+charge	ücret; şarj etmek; suçlamak	n,v	B1	is	641	
+cold	soğuk; soğuk algınlığı	adj,n	A1	do	642	
+create	yaratmak	v	A2	fi	643	
+effect	etki	n	A2	so	644	
+eye	göz	n	A1	vu	645	
+funny	komik	adj	A1	du	646	
+hand-held	elde taşınan	adj	B1	tm	647	
+limited	sınırlı	adj	B1	si	648	
+moving	dokunaklı; hareketli	adj	B2	du	649	
+network	ağ	n	B1	tm	650	
+peace	barış	n	A1	to	651	
+recently	son zamanlarda	adv	A2	zs	652	
+store	mağaza; depolamak	n,v	A1	is	653	
+student	öğrenci	n	A1	eg	654	
+tomorrow	yarın	adv,n	A1	zs	655	
+track	iz; parkur; takip etmek	n,v	A2	sa	656	
+weight	ağırlık, kilo	n	A2	vu	657	
+addition	ek, ilave; toplama	n	A2	zs	658	
+ahead	ileride, önde	adv	A2	so	659	
+allow	izin vermek	v	A2	fi	660	
+anti	karşıt	adj	B1	so	661	
+association	dernek; çağrışım	n	A2	to	662	
+beat	yenmek; vurmak; ritim	n,v	B1	sa	663	
+brown	kahverengi	adj,n	A1	si	664	
+capital	başkent; sermaye; büyük harf	n	A2	to	665	
+committee	komite	n	A2	to	666	
+conference	konferans	n	B2	is	667	
+difference	fark	n	A1	so	668	
+double	çift; iki katı	adj,n,v	A2	zs	669	
+expect	beklemek, ummak	v	A2	fi	670	
+gas	gaz; benzin	n	A2	tm	671	
+half-price	yarı fiyatına	adj,adv	A2	is	672	
+island	ada	n	A1	do	673	
+normal	normal	adj	A2	si	674	
+population	nüfus	n	A2	to	675	
+potential	potansiyel	adj,n	B1	si	676	
+pressure	baskı; basınç	n	A2	so	677	
+radio	radyo	n	A1	tm	678	
+station	istasyon	n	A1	se	679	
+text	metin; mesaj atmak	n,v	A2	tm	680	
+treatment	tedavi; muamele	n	B1	vu	681	
+western	batılı	adj	B2	se	682	
+beginning	başlangıç	n	A2	zs	683	
+campaign	kampanya	n,v	B2	to	684	
+certainly	kesinlikle	adv	A2	so	685	
+completely	tamamen	adv	B1	so	686	
+content	içerik; memnun	adj,n	B1	tm	687	
+credit	kredi; itibar	n	A2	is	688	
+cross	geçmek; çarpı; kızgın	n,v	A2	se	689	
+female	dişi, kadın	adj,n	A2	in	690	
+focus	odak; odaklanmak	n,v	A1	eg	691	
+husband	koca, eş	n	A1	in	692	
+ice	buz	n	A1	do	693	
+individual	birey; bireysel	adj,n	B1	in	694	
+interesting	ilginç	adj	A1	si	695	
+join	katılmak	v	A1	fi	696	
+leading	önde gelen	adj	B1	si	697	
+message	mesaj	n	A1	tm	698	
+nearly	neredeyse	adv	A2	so	699	
+particular	belirli, özel	adj	B2	si	700	
+previous	önceki	adj	B1	zs	701	
+quickly	hızlıca	adv	A1	so	702	
+region	bölge	n	B1	se	703	
+section	bölüm	n	A1	so	704	
+sort	tür; sıralamak	n,v	B1	so	705	
+speed	hız	n,v	A2	se	706	
+travel	seyahat; seyahat etmek	n,v	A1	se	707	
+consider	düşünmek, göz önünde bulundurmak	v	A2	fi	708	
+contact	iletişim; temasa geçmek	n,v	A2	in	709	
+drop	düşürmek; damla	n,v	A1	fi	710	
+fair	adil; fuar	adj,n	A1	si	711	
+kid	çocuk; şaka yapmak	n,v	A1	in	712	
+link	bağlantı	n,v	B1	tm	713	
+next-door	yan komşu	adj	B1	in	714	
+positive	olumlu	adj	B1	si	715	
+sale	satış; indirim	n	A1	is	716	
+tour	tur	n,v	A2	se	717	
+welcome	hoş geldin; karşılamak	adj,n,v	A1	du	718	
+absolutely	kesinlikle	adv	B1	so	719	
+additional	ek, ilave	adj	A2	si	720	
+extra	ekstra	adj,adv,n	A2	si	721	
+immediately	hemen	adv	B1	zs	722	
+minute	dakika	n	A1	zs	723	
+nature	doğa	n	A2	do	724	
+quick	hızlı	adj	A2	si	725	
+sell	satmak	v	A1	is	726	
+short-term	kısa vadeli	adj	B2	zs	727	
+significant	önemli, kayda değer	adj	A2	si	728	
+side-step	kaçınmak, geçiştirmek	v	C2	fi	729	
+agree	katılmak, aynı fikirde olmak	v	A1	fi	730	
+clean	temiz; temizlemek	adj,v	A1	ev	731	
+computer	bilgisayar	n	A1	tm	732	
+construction	inşaat	n	B1	is	733	
+episode	bölüm (dizi)	n	A2	tm	734	
+favorite	favori	adj,n	A1	si	735	
+income	gelir	n	B1	is	736	
+justice	adalet	n	B1	to	737	
+manager	yönetici	n	A2	is	738	
+movement	hareket	n	B1	so	739	
+photo	fotoğraf	n	A1	sa	740	
+safety	güvenlik	n	B1	to	741	
+scene	sahne	n	A2	sa	742	
+spend	harcamak; geçirmek	v	A1	is	743	
+statement	açıklama, ifade	n	A2	to	744	
+sun	güneş	n	A1	do	745	
+ability	yetenek	n	A2	du	746	
+coach	antrenör; otobüs	n,v	A1	sa	747	
+collection	koleksiyon	n	A1	sa	748	
+definitely	kesinlikle	adv	B1	so	749	
+expected	beklenen	adj	B2	si	750	
+gun	silah	n	A2	to	751	
+heavy	ağır	adj	A1	si	752	
+knowledge	bilgi	n	A2	eg	753	
+particularly	özellikle	adv	B1	so	754	
+search	aramak; arama	n,v	A2	tm	755	
+subject	konu; ders	n	A1	eg	756	
+train	tren; eğitmek	n,v	A1	se	757	
+wide	geniş	adj,adv	A2	si	758	
+author	yazar	n	A2	sa	759	
+brother-in-law	enişte, kayınbirader	n	B2	in	760	
+claim	iddia; iddia etmek	n,v	A2	to	761	
+dad	baba (gündelik)	n	A1	in	762	
+developed	gelişmiş	adj	A2	si	763	
+fear	korku; korkmak	n,v	A2	du	764	
+fit	formda; uymak	adj,n,v	A2	vu	765	
+generally	genellikle	adv	B1	so	766	
+global	küresel	adj	B1	to	767	
+hotel	otel	n	A1	se	768	
+interested	ilgili, meraklı	adj	A1	du	769	
+judge	hakim; yargılamak	n,v	A1	to	770	
+lady	hanımefendi	n	A1	in	771	
+leader	lider	n	A1	to	772	
+letter	mektup; harf	n	A1	eg	773	
+material	malzeme	n	A2	tm	774	
+opportunity	fırsat	n	A2	is	775	
+plus	artı	n	A2	zs	776	
+product	ürün	n	A2	is	777	
+regular	düzenli	adj	A2	si	778	
+secretary	sekreter	n	A2	is	779	
+sister	kız kardeş	n	A1	in	780	
+unit	birim; ünite	n	A2	zs	781	
+annual	yıllık	adj	B1	zs	782	
+anymore	artık	adv	A2	zs	783	
+bar	bar; çubuk	n,v	A1	ye	784	
+battle	muharebe, savaş	n	B1	to	785	
+brain	beyin	n	A1	vu	786	
+contract	sözleşme	n,v	B2	is	787	
+degree	derece; diploma	n	A2	eg	788	
+floor	zemin; kat	n	A1	ev	789	
+growing	büyüyen	adj	B2	si	790	
+hurt	incitmek; yaralı	adj,v	A1	vu	791	
+image	görüntü, imaj	n	A2	tm	792	
+insurance	sigorta	n	B1	is	793	
+majority	çoğunluk	n	B1	to	794	
+opening	açılış	n	B1	is	795	
+opinion	görüş	n	A2	so	796	
+physical	fiziksel	adj	A2	vu	797	
+pro	profesyonel	n	A2	sa	798	
+reach	ulaşmak	n,v	A2	fi	799	
+rule	kural; yönetmek	n,v	A1	to	800	
+seriously	ciddi şekilde	adv	A2	so	801	
+sports	spor	adj	B1	sa	802	
+stupid	aptal	adj	B1	du	803	
+successful	başarılı	adj	A1	si	804	
+active	aktif	adj	B1	si	805	
+administration	yönetim	n	B1	to	806	
+approach	yaklaşım; yaklaşmak	n,v	B1	so	807	
+cancer	kanser	n	B1	vu	808	
+civil	sivil; medeni	adj	B1	to	809	
+dance	dans; dans etmek	n,v	A1	sa	810	
+defense	savunma	n	B1	to	811	
+direction	yön	n	A2	se	812	
+independent	bağımsız	adj	B1	si	813	
+last-minute	son dakika	adj	B2	zs	814	
+master	usta; uzmanlaşmak	n	B2	eg	815	
+ship	gemi; göndermek	n,v	A1	se	816	
+stock	stok; hisse senedi	n,v	B2	is	817	
+weekend	hafta sonu	n	A1	zs	818	
+wonder	merak etmek; harika	n,v	A2	du	819	
+worst	en kötü	adj,adv,n	A2	si	820	
+awesome	harika	adj	B1	si	821	
+band	müzik grubu; bant	n	A1	sa	822	
+beach	plaj	n	A1	se	823	
+cash	nakit	n	A2	is	824	
+clearly	açıkça	adv	A2	so	825	
+commercial	ticari; reklam	adj,n	B1	is	826	
+daughter-in-law	gelin	n	B2	in	827	
+effort	çaba	n	A2	so	828	
+fan	hayran; vantilatör	n	A1	sa	829	
+fighting	çatışma	n	B2	to	830	
+imagine	hayal etmek	v	A1	du	831	
+impact	etki	n	A2	so	832	
+lack	eksiklik; yoksun olmak	n,v	A2	so	833	
+latest	en son	adj	A2	zs	834	
+learning	öğrenme	n	B2	eg	835	
+multiple	çoklu	adj	B2	zs	836	
+operation	ameliyat; işlem	n	B1	vu	837	
+organization	kuruluş	n	B1	is	838	
+protect	korumak	v	B1	fi	839	
+secret	sır; gizli	adj,n	A2	so	840	
+senior	kıdemli; yaşlı	adj,n	A2	is	841	
+spring	ilkbahar; yay; kaynak	n	A1	do	842	
+wear	giymek	v	A1	gi	843	
+address	adres; hitap etmek	n,v	A1	in	844	
+analysis	analiz	n	B1	eg	845	
+anyway	neyse, her neyse	adv	A2	so	846	
+choose	seçmek	v	A1	fi	847	
+color	renk	n,v	A1	sa	848	
+commission	komisyon	n,v	B2	is	849	
+competition	yarışma; rekabet	n	A2	sa	850	
+direct	doğrudan; yönetmek	adj,v	A2	si	851	
+dream	rüya, hayal	n,v	A1	du	852	
+easily	kolayca	adv	A2	so	853	
+finish	bitirmek	n,v	A1	fi	854	
+first-floor	birinci kat	adj	B1	ev	855	
+grand	büyük, görkemli	adj	B2	si	856	
+literally	kelimenin tam anlamıyla	adv	B2	so	857	
+luck	şans	n	A1	du	858	
+marriage	evlilik	n	B1	in	859	
+necessary	gerekli	adj	A2	si	860	
+rich	zengin	adj	A1	si	861	
+skin	cilt, deri	n	B1	vu	862	
+sweet	tatlı	adj,n	A1	ye	863	
+thus	böylece	adv	B1	so	864	
+touch	dokunmak; dokunuş	n,v	A1	fi	865	
+yesterday	dün	adv	A1	zs	866	
+closed	kapalı	adj	A1	si	867	
+damage	hasar; zarar vermek	n,v	B1	so	868	
+directly	doğrudan	adv	B1	so	869	
+disease	hastalık	n	B1	vu	870	
+doctor	doktor	n	A1	vu	871	
+doubt	şüphe; şüphe etmek	n,v	A2	du	872	
+drink	içecek; içmek	n,v	A1	ye	873	
+fish	balık; balık tutmak	n,v	A1	hy	874	
+gay	eşcinsel; neşeli	adj	B1	in	875	
+glad	memnun	adj	A1	du	876	
+grow	büyümek; yetiştirmek	v	A1	fi	877	
+machine	makine	n	A1	tm	878	
+notice	fark etmek; duyuru	n,v	A2	fi	879	
+overall	genel olarak	adj,adv	B2	so	880	
+planning	planlama	n	B2	is	881	
+professor	profesör	n	B1	eg	882	
+sit	oturmak	v	A1	fi	883	
+trip	gezi	n,v	A1	se	884	
+self-worth	öz değer	n	C1	du	885	
+basic	temel	adj	A2	si	886	
+captain	kaptan	n	A2	sa	887	
+carry	taşımak	v	A1	fi	888	
+crime	suç	n	A2	to	889	
+effective	etkili	adj	B1	si	890	
+explain	açıklamak	v	A2	fi	891	
+fully	tamamen	adv	A2	so	892	
+highly	son derece	adv	B1	so	893	
+male	erkek	adj,n	A2	in	894	
+plant	bitki; fabrika; dikmek	n,v	A2	do	895	
+reality	gerçeklik	n	B1	so	896	
+smith	demirci	n	A1	is	897	
+spot	nokta; leke; fark etmek	n,v	A1	so	898	
+winter	kış	n	A1	do	899	
+worse	daha kötü	adj,adv,n	A2	si	900	
+advice	tavsiye	n	A2	so	901	
+agreement	anlaşma	n	B1	is	902	
+award	ödül; ödüllendirmek	n,v	A2	sa	903	
+block	blok; engellemek	n,v	A1	se	904	
+broken	kırık	adj	A1	si	905	
+challenge	meydan okuma; zorluk	n,v	A2	so	906	
+comment	yorum; yorum yapmak	n,v	B1	tm	907	
+equipment	ekipman	n	B1	tm	908	
+eventually	sonunda	adv	B1	zs	909	
+holy	kutsal	adj	B1	to	910	
+killing	öldürme	n	B1	to	911	
+nation	ulus, millet	n	A2	to	912	
+otherwise	aksi takdirde	adv	B1	so	913	
+primary	birincil; ilk	adj	B2	si	914	
+purpose	amaç	n	A2	so	915	
+responsible	sorumlu	adj	B1	du	916	
+shop	dükkan; alışveriş yapmak	n,v	A1	is	917	
+sick	hasta	adj	A1	vu	918	
+teacher	öğretmen	n	A1	eg	919	
+theory	teori	n	B1	eg	920	
+agency	ajans	n	A2	is	921	
+avoid	kaçınmak	v	A2	fi	922	
+camera	kamera	n	A1	tm	923	
+catch	yakalamak	n,v	A1	fi	924	
+cell	hücre	n	B1	vu	925	
+coast	kıyı	n,v	A2	do	926	
+drug	ilaç; uyuşturucu	n	A2	vu	927	
+economy	ekonomi	n	B1	is	928	
+environment	çevre	n	B2	do	929	
+executive	yönetici	adj,n	B2	is	930	
+foot	ayak	n	B1	vu	931	
+hall	salon, koridor	n	A1	ev	932	
+mass	kitle; kütle	adj,n	B1	to	933	
+meaning	anlam	n	A2	eg	934	
+mission	görev	n	B1	is	935	
+politics	siyaset	n	B1	to	936	
+pop	pop müzik; patlamak	n,v	A1	sa	937	
+status	durum, statü	n	B1	to	938	
+therefore	bu nedenle	adv	A2	so	939	
+trial	duruşma; deneme	n	B2	to	940	
+truly	gerçekten	adv	A2	so	941	
+weather	hava durumu	n	A1	do	942	
+activity	etkinlik	n	A1	sa	943	
+application	başvuru; uygulama	n	B1	tm	944	
+coffee	kahve	n	A1	ye	945	
+complex	karmaşık	adj	B1	si	946	
+condition	durum; koşul	n,v	A2	so	947	
+division	bölüm; bölme	n	B2	zs	948	
+evening	akşam	n	A1	zs	949	
+flight	uçuş	n	A2	se	950	
+freedom	özgürlük	n	A2	to	951	
+heat	ısı; ısıtmak	n,v	A2	do	952	
+interview	mülakat, röportaj	n,v	A1	is	953	
+library	kütüphane	n	A1	eg	954	
+location	konum	n	B1	se	955	
+murder	cinayet	n,v	A2	to	956	
+queen	kraliçe	n	A2	to	957	
+walking	yürüyüş	n	A2	sa	958	
+standing	ayakta; itibar	n	C2	so	959	
+accept	kabul etmek	v	A2	fi	960	
+actual	gerçek, asıl	adj	B2	si	961	
+appear	görünmek; ortaya çıkmak	v	A2	fi	962	
+attempt	girişim; denemek	n,v	A2	fi	963	
+channel	kanal	n	B1	tm	964	
+distance	mesafe	n	B1	se	965	
+exchange	değişim; değiştirmek	n,v	A2	is	966	
+fat	şişman; yağ	adj,n	A1	vu	967	
+finding	bulgu	n	B1	eg	968	
+glass	cam; bardak	n	A1	ev	969	
+mobile	mobil; cep telefonu	adj,n	A1	tm	970	
+northern	kuzeyli	adj	B1	se	971	
+powerful	güçlü	adj	A2	si	972	
+prior	önceki	adj	B2	zs	973	
+protection	koruma	n	B1	to	974	
+receive	almak, teslim almak	v	A2	fi	975	
+religious	dini; dindar	adj	B1	to	976	
+ride	binmek; yolculuk	n,v	A1	se	977	
+royal	kraliyet	adj	A2	to	978	
+screen	ekran; taramak	n,v	A2	tm	979	
+serve	hizmet etmek; servis yapmak	v	A2	is	980	
+slow	yavaş	adj,adv,v	A1	si	981	
+species	tür (canlı)	n	B2	hy	982	
+speech	konuşma, söylev	n	A1	to	983	
+traffic	trafik	n	A2	se	984	
+tree	ağaç	n	A1	do	985	
+wonderful	harika	adj	A1	si	986	
+airport	havalimanı	n	A1	se	987	
+begin	başlamak	v	A1	fi	988	
+bottom	alt, dip	n	A1	so	989	
+demand	talep; talep etmek	n,v	B1	is	990	
+engine	motor	n	B1	tm	991	
+famous	ünlü	adj	A1	si	992	
+investment	yatırım	n	B2	is	993	
+lie	yalan; uzanmak	n,v	A2	du	994	
+partner	ortak; partner	n	A1	in	995	
+sad	üzgün	adj	A1	du	996	
+solution	çözüm	n	A2	so	997	
+southern	güneyli	adj	B1	se	998	
+square	kare; meydan	adj,n	A2	se	999	
+structure	yapı	n	A2	so	1000	
+traditional	geleneksel	adj	A2	sa	1001	
+twice	iki kez	adv	A2	zs	1002	
+wind	rüzgâr; sarmak	n,v	A1	do	1003	
+worry	endişe; endişelenmek	n,v	A1	du	1004	
+brand	marka	n	A2	is	1005	
+bus	otobüs	n	A1	se	1006	
+cent	sent	n	A2	is	1007	
+count	saymak	n,v	A2	zs	1008	
+critical	kritik; eleştirel	adj	B1	si	1009	
+digital	dijital	adj	B1	tm	1010	
+fresh	taze	adj	A2	ye	1011	
+lake	göl	n	A2	do	1012	
+mental	zihinsel	adj	B1	vu	1013	
+mostly	çoğunlukla	adv	A2	so	1014	
+mouth	ağız	n	A1	vu	1015	
+owner	sahip	n	A1	is	1016	
+previously	daha önce	adv	B2	zs	1017	
+realize	fark etmek	v	A2	fi	1018	
+remain	kalmak	v	A2	fi	1019	
+scale	ölçek; terazi	n	A2	zs	1020	
+score	skor; puan almak	n,v	B1	sa	1021	
+separate	ayrı; ayırmak	adj,v	A2	si	1022	
+sister-in-law	görümce, baldız, yenge	n	B2	in	1023	
+smart	akıllı; şık	adj	A1	si	1024	
+surface	yüzey	n	B1	so	1025	
+throw	atmak	n,v	A1	fi	1026	
+totally	tamamen	adv	B1	so	1027	
+wedding	düğün	n	A2	in	1028	
+benefit	fayda; yararlanmak	n,v	B1	so	1029	
+budget	bütçe	adj,n	A2	is	1030	
+click	tıklamak	n,v	A2	tm	1031	
+estate	mülk, emlak	n	B2	is	1032	
+faith	inanç	n	B2	to	1033	
+fashion	moda	n	A2	gi	1034	
+feature	özellik	n,v	A2	tm	1035	
+fund	fon; finanse etmek	n,v	B1	is	1036	
+generation	nesil	n	A2	in	1037	
+hearing	duruşma; işitme	n	B1	to	1038	
+hill	tepe	n	A1	do	1039	
+metal	metal	n	A2	tm	1040	
+profile	profil	n	B2	tm	1041	
+pull	çekmek	v	A2	fi	1042	
+push	itmek	n,v	A1	fi	1043	
+rose	gül	n	A1	do	1044	
+seat	koltuk	n	A1	ev	1045	
+sexual	cinsel	adj	B2	in	1046	
+target	hedef	n	A2	so	1047	
+understanding	anlayış	adj,n	B2	du	1048	
+village	köy	n	A2	se	1049	
+agent	ajan; temsilci	n	A2	is	1050	
+animal	hayvan	n	A1	hy	1051	
+apply	başvurmak; uygulamak	v	A2	is	1052	
+authority	otorite, yetki	n	B1	to	1053	
+basis	temel, esas	n	B1	so	1054	
+brand-new	yepyeni	adj	B1	si	1055	
+draw	çizmek; çekmek	n,v	A1	sa	1056	
+dude	ahbap	n	B1	in	1057	
+enter	girmek	v	A2	fi	1058	
+foundation	vakıf; temel	n	B1	so	1059	
+gain	kazanmak; kazanç	n,v	B1	fi	1060	
+memory	hafıza; anı	n	A1	du	1061	
+prime	asıl, başlıca	adj	B2	si	1062	
+ring	yüzük; çalmak (zil)	n,v	A1	gi	1063	
+rise	yükselmek; artış	n,v	B1	fi	1064	
+silver	gümüş	adj,n	A2	is	1065	
+soul	ruh	n	B1	du	1066	
+spread	yaymak; yayılmak	n,v	A2	fi	1067	
+supply	tedarik; sağlamak	n,v	B1	is	1068	
+waste	atık; israf etmek	adj,n,v	B1	do	1069	
+weird	tuhaf	adj	B1	si	1070	
+adult	yetişkin	adj,n	A2	in	1071	
+apparently	görünüşe göre	adv	A2	so	1072	
+artist	sanatçı	n	B1	sa	1073	
+chairman	başkan	n	A2	is	1074	
+edition	baskı (yayın)	n	B1	tm	1075	
+engineering	mühendislik	n	B1	eg	1076	
+grade	not; sınıf	n,v	A1	eg	1077	
+healthy	sağlıklı	adj	A1	vu	1078	
+institute	enstitü	n,v	B1	eg	1079	
+long-distance	uzun mesafe	adj	B2	se	1080	
+method	yöntem	n	A2	eg	1081	
+obviously	açıkçası	adv	B1	so	1082	
+option	seçenek	n	B1	so	1083	
+prison	hapishane	n	B1	to	1084	
+remains	kalıntılar	n	B2	eg	1085	
+stone	taş	n	A1	do	1086	
+strength	güç	n	A2	vu	1087	
+wild	vahşi	adj	A2	hy	1088	
+window	pencere	n	A1	ev	1089	
+winner	kazanan	n	A2	sa	1090	
+bag	çanta	n	A1	gi	1091	
+bet	bahse girmek	v	B1	sa	1092	
+camp	kamp	n,v	A1	se	1093	
+cast	oyuncu kadrosu; atmak	n,v	B2	sa	1094	
+correct	doğru; düzeltmek	adj,v	A1	si	1095	
+dangerous	tehlikeli	adj	A2	si	1096	
+extremely	son derece	adv	A2	so	1097	
+firm	şirket; sağlam	adj,n,v	B1	is	1098	
+handle	kulp; başa çıkmak	n,v	A2	fi	1099	
+improve	geliştirmek	v	A2	fi	1100	
+indeed	gerçekten	adv	A2	so	1101	
+negative	olumsuz	adj	A2	si	1102	
+prevent	önlemek	v	A2	fi	1103	
+spirit	ruh	n	B1	du	1104	
+television	televizyon	n	A1	tm	1105	
+till	-e kadar; kasa	n	A2	zs	1106	
+trouble	sorun, dert	n,v	A2	so	1107	
+removed	uzak, kaldırılmış	adj	C1	si	1108	
+advantage	avantaj	n	A2	so	1109	
+apart	ayrı	adv	A2	so	1110	
+aware	farkında	adj	B1	du	1111	
+cat	kedi	n	A1	hy	1112	
+decide	karar vermek	v	A2	fi	1113	
+dinner	akşam yemeği	n	A1	ye	1114	
+eastern	doğulu	adj	B1	se	1115	
+fifth	beşinci	n	B1	zs	1116	
+function	işlev; çalışmak	n,v	A2	tm	1117	
+gift	hediye; yetenek	n	A1	in	1118	
+impossible	imkânsız	adj	A2	si	1119	
+influence	etki; etkilemek	n,v	A2	so	1120	
+marketing	pazarlama	n	B2	is	1121	
+produce	üretmek	v	A2	is	1122	
+progress	ilerleme	n,v	B1	so	1123	
+proud	gururlu	adj	B1	du	1124	
+require	gerektirmek	v	B1	fi	1125	
+shooting	silahlı saldırı; çekim	n	B2	to	1126	
+shut	kapatmak	adj,v	A2	fi	1127	
+van	minibüs, kamyonet	n	B1	se	1128	
+wood	tahta; orman	n	A2	do	1129	
+background	arka plan	n	A2	so	1130	
+birth	doğum	n	A1	in	1131	
+bridge	köprü	n	A1	se	1132	
+concept	kavram	n	B1	eg	1133	
+copy	kopya; kopyalamak	n,v	A1	tm	1134	
+dear	sevgili, aziz	adj,n	A1	du	1135	
+garden	bahçe	n	A1	ev	1136	
+host	ev sahibi; sunucu	n	A2	in	1137	
+journal	dergi; günlük	n	B1	eg	1138	
+labor	emek, işgücü	n	A2	is	1139	
+leadership	liderlik	n	B1	is	1140	
+length	uzunluk	n	B1	zs	1141	
+lucky	şanslı	adj	A1	du	1142	
+patient	hasta; sabırlı	adj,n	A2	vu	1143	
+possibly	muhtemelen	adv	A2	so	1144	
+prove	kanıtlamak	v	B1	fi	1145	
+rare	nadir	adj	B1	si	1146	
+setting	ortam; ayar	n	B1	so	1147	
+software	yazılım	n	A2	tm	1148	
+tough	zorlu; sert	adj	B2	si	1149	
+ad	reklam	n	B1	tm	1150	
+alive	canlı, hayatta	adj	A2	vu	1151	
+apple	elma	n	A1	ye	1152	
+balance	denge; dengelemek	n,v	B1	so	1153	
+birthday	doğum günü	n	A1	in	1154	
+boss	patron	n	A2	is	1155	
+connection	bağlantı	n	B1	tm	1156	
+dress	elbise; giyinmek	n,v	A1	gi	1157	
+fellow	arkadaş; hemcins	adj,n	B1	in	1158	
+horse	at	n	A1	hy	1159	
+magic	sihir	adj,n	A2	sa	1160	
+map	harita	n	A1	se	1161	
+net	ağ; net	adj,n	A2	so	1162	
+request	istek; rica etmek	n,v	A2	fi	1163	
+stick	sopa; yapıştırmak	n,v	B1	fi	1164	
+vehicle	araç	n	B1	se	1165	
+volume	hacim; ses düzeyi; cilt	n	B1	zs	1166	
+wake	uyanmak	n,v	A1	vu	1167	
+aid	yardım	n,v	B1	to	1168	
+beauty	güzellik	n	A2	si	1169	
+billion	milyar	n	B2	zs	1170	
+busy	meşgul	adj	A1	si	1171	
+concerned	endişeli; ilgili	adj	B1	du	1172	
+conversation	sohbet	n	A1	in	1173	
+corner	köşe	n	A1	se	1174	
+criminal	suçlu; cezai	adj,n	B1	to	1175	
+cultural	kültürel	adj	B1	sa	1176	
+develop	geliştirmek	v	A2	fi	1177	
+driver	sürücü	n	A1	se	1178	
+existing	mevcut	adj	B2	si	1179	
+farm	çiftlik	n	A1	do	1180	
+file	dosya	n,v	A1	tm	1181	
+fix	tamir etmek; sabitlemek	n,v	A2	fi	1182	
+fly	uçmak; sinek	n,v	A1	se	1183	
+frank	açık sözlü	adj	A2	du	1184	
+guide	rehber; yol göstermek	n,v	B1	se	1185	
+investigation	soruşturma	n	B1	to	1186	
+raise	kaldırmak; yetiştirmek	v	A2	fi	1187	
+responsibility	sorumluluk	n	B1	du	1188	
+roll	yuvarlamak; rulo	n,v	A2	fi	1189	
+slightly	biraz	adv	B1	so	1190	
+suggest	önermek	v	A2	fi	1191	
+surprise	sürpriz; şaşırtmak	n,v	A1	du	1192	
+technical	teknik	adj	B2	tm	1193	
+treat	davranmak; ikram	n,v	B1	fi	1194	
+unique	eşsiz	adj	B1	si	1195	
+variety	çeşitlilik	n	B1	so	1196	
+violence	şiddet	n	B1	to	1197	
+youth	gençlik	n	A2	in	1198	
+appreciate	takdir etmek	v	A2	du	1199	
+dry	kuru; kurutmak	adj,v	A1	si	1200	
+edge	kenar	n	B1	so	1201	
+evil	kötü, şeytani	adj,n	B2	du	1202	
+excited	heyecanlı	adj	A1	du	1203	
+forever	sonsuza dek	adv	A2	zs	1204	
+injury	yaralanma	n	B1	vu	1205	
+iron	demir; ütü	n,v	B1	ev	1206	
+lovely	sevimli, hoş	adj	A1	si	1207	
+mad	kızgın; deli	adj	A2	du	1208	
+magazine	dergi	n	A1	tm	1209	
+parliament	meclis, parlamento	n	B2	to	1210	
+prepared	hazır	adj	B1	si	1211	
+reference	referans; atıf	n	B2	eg	1212	
+religion	din	n	B1	to	1213	
+somewhere	bir yerde	adv	A2	se	1214	
+strategy	strateji	n	A2	is	1215	
+web	ağ; internet	n	A2	tm	1216	
+wine	şarap	n	A2	ye	1217	
+arm	kol	n,v	A1	vu	1218	
+audience	izleyici	n	A2	sa	1219	
+bay	koy	n	A2	do	1220	
+blog	blog	n	B1	tm	1221	
+core	çekirdek, öz	n	B2	so	1222	
+democratic	demokratik	adj	B1	to	1223	
+description	tanım	n	A2	eg	1224	
+excellent	mükemmel	adj	A1	si	1225	
+exist	var olmak	v	A2	fi	1226	
+guard	bekçi; korumak	n,v	A2	to	1227	
+honest	dürüst	adj	B1	du	1228	
+medicine	ilaç; tıp	n	A1	vu	1229	
+mention	bahsetmek	n,v	A2	fi	1230	
+mountain	dağ	n	A1	do	1231	
+nuclear	nükleer	adj	B1	tm	1232	
+port	liman	n	B1	se	1233	
+presence	varlık; mevcudiyet	n	B1	so	1234	
+reaction	tepki	n	B2	so	1235	
+reduce	azaltmak	v	B1	fi	1236	
+shoot	ateş etmek; çekim yapmak	v	A2	fi	1237	
+solid	katı; sağlam	adj	B1	si	1238	
+sport	spor	n	A1	sa	1239	
+stress	stres	n,v	B1	vu	1240	
+taste	tat; tatmak	n,v	B1	ye	1241	
+tea	çay	n	A1	ye	1242	
+victory	zafer	n	B1	sa	1243	
+cost-effective	uygun maliyetli	adj	C1	is	1244	
+afternoon	öğleden sonra	n	A1	zs	1245	
+assistant	asistan	adj,n	A2	is	1246	
+classic	klasik	adj,n	A2	sa	1247	
+clothes	giysiler	n	A1	gi	1248	
+electric	elektrikli	adj	A2	tm	1249	
+emergency	acil durum	n	A2	vu	1250	
+entirely	tamamen	adv	B1	so	1251	
+failure	başarısızlık	n	B1	so	1252	
+festival	festival	n	A1	sa	1253	
+flat	daire; düz	adj,adv,n	A1	ev	1254	
+fuel	yakıt	n	B1	tm	1255	
+hello	merhaba	n	A1	in	1256	
+ill	hasta	adj	A2	vu	1257	
+initial	ilk; baş harf	adj,n	B1	zs	1258	
+kick	tekmelemek	n,v	A1	sa	1259	
+mail	posta	n,v	A1	tm	1260	
+massive	devasa	adj	B1	si	1261	
+pair	çift	n	A1	zs	1262	
+plane	uçak	n	A1	se	1263	
+plenty	bol	n	A2	zs	1264	
+prince	prens	n	A1	to	1265	
+proper	uygun, düzgün	adj	A2	si	1266	
+quarter	çeyrek	n	A1	zs	1267	
+regional	bölgesel	adj	B1	se	1268	
+session	oturum	n	B1	eg	1269	
+shape	şekil	n,v	A2	so	1270	
+sky	gökyüzü	n	A1	do	1271	
+teaching	öğretim	n	B1	eg	1272	
+transfer	transfer; aktarmak	n,v	B1	is	1273	
+upper	üst	adj	B1	so	1274	
+useful	faydalı	adj	A2	si	1275	
+valley	vadi	n	A2	do	1276	
+willing	istekli	adj	B2	du	1277	
+zone	bölge	n	A2	se	1278	
+accident	kaza	n	A2	se	1279	
+advanced	ileri düzey	adj	A2	si	1280	
+alternative	alternatif	adj,n	B1	so	1281	
+anywhere	herhangi bir yer	adv	A2	se	1282	
+bear	ayı; katlanmak	n,v	A1	hy	1283	
+boat	tekne	n	A1	se	1284	
+capacity	kapasite	n	B1	zs	1285	
+cheap	ucuz	adj	A2	is	1286	
+climate	iklim	n	B1	do	1287	
+discussion	tartışma	n	A2	eg	1288	
+duty	görev; vergi	n	B1	is	1289	
+fantastic	harika	adj	A2	si	1290	
+governor	vali	n	B1	to	1291	
+industrial	endüstriyel	adj	B1	is	1292	
+joint	ortak; eklem	adj,n	B1	vu	1293	
+mix	karıştırmak	n,v	A2	ye	1294	
+museum	müze	n	A2	sa	1295	
+path	patika, yol	n	A2	se	1296	
+promise	söz; söz vermek	n,v	A2	du	1297	
+proposed	önerilen	adj	B2	so	1298	
+purchase	satın alma	n,v	B2	is	1299	
+rain	yağmur; yağmak	n,v	A1	do	1300	
+remove	kaldırmak	v	B1	fi	1301	
+steel	çelik	n	B1	tm	1302	
+terrible	berbat	adj	A1	si	1303	
+tired	yorgun	adj	A1	vu	1304	
+turning	dönemeç, sapak	n	B1	se	1305	
+vice	yardımcı (başkan vb.); ahlaksızlık	adj	B1	to	1306	
+warm	ılık, sıcak; ısıtmak	adj,v	A1	do	1307	
+afraid	korkmuş	adj	A1	du	1308	
+beer	bira	n	A2	ye	1309	
+border	sınır	n	B1	to	1310	
+command	komut; emir	n	B1	tm	1311	
+crew	mürettebat, ekip	n	B2	is	1312	
+crowd	kalabalık	n	A2	in	1313	
+dating	flört	n	B1	in	1314	
+enemy	düşman	n	B1	to	1315	
+ensure	sağlamak, garantilemek	v	B1	fi	1316	
+environmental	çevresel	adj	B1	do	1317	
+fixed	sabit	adj	B2	si	1318	
+forest	orman	n	A2	do	1319	
+intelligence	zekâ; istihbarat	n	A2	du	1320	
+limit	sınır; sınırlamak	n,v	B1	so	1321	
+moon	ay (gök cismi)	n	A1	do	1322	
+ocean	okyanus	n	B1	do	1323	
+profit	kâr	n	B2	is	1324	
+proof	kanıt	n	B1	to	1325	
+suit	takım elbise; uymak	n,v	A2	gi	1326	
+appearance	görünüş	n	A2	in	1327	
+behavior	davranış	n	A2	du	1328	
+chair	sandalye	n	A1	ev	1329	
+debt	borç	n	B1	is	1330	
+domestic	yerli; evcil; ev içi	adj	B2	ev	1331	
+expensive	pahalı	adj	A1	is	1332	
+historical	tarihi	adj	B1	eg	1333	
+honestly	dürüstçe	adv	B1	du	1334	
+honor	onur	n,v	A2	du	1335	
+jump	zıplamak	n,v	A1	sa	1336	
+launch	başlatmak; fırlatmak	n,v	B1	is	1337	
+minimum	asgari	adj,n	B1	zs	1338	
+native	yerli; ana (dil)	adj	A2	in	1339	
+originally	aslen	adv	B2	so	1340	
+ray	ışın	n	A2	do	1341	
+suddenly	aniden	adv	B1	zs	1342	
+survey	anket	n	A1	eg	1343	
+update	güncelleme; güncellemek	n,v	B1	tm	1344	
+user	kullanıcı	n	B2	tm	1345	
+writer	yazar	n	A1	sa	1346	
+yellow	sarı	adj,n	A1	si	1347	
+ancient	antik, kadim	adj	A2	eg	1348	
+communication	iletişim	n	A2	tm	1349	
+download	indirmek	n,v	A2	tm	1350	
+email	e-posta	n,v	A1	tm	1351	
+ending	son, bitiş	n	A2	sa	1352	
+exercise	egzersiz; alıştırma	n,v	A1	vu	1353	
+express	ifade etmek; ekspres	n,v	A2	fi	1354	
+flow	akış; akmak	n,v	B1	do	1355	
+girlfriend	kız arkadaş	n	A1	in	1356	
+hero	kahraman	n	A2	sa	1357	
+illegal	yasadışı	adj	A2	to	1358	
+joke	şaka	n,v	A2	du	1359	
+loan	kredi, borç	n	B2	is	1360	
+planet	gezegen	n	A2	eg	1361	
+restaurant	restoran	n	A1	ye	1362	
+shopping	alışveriş	n	A1	is	1363	
+soft	yumuşak	adj	A2	si	1364	
+stuck	sıkışmış	adj	B1	si	1365	
+sugar	şeker	n	A1	ye	1366	
+surprised	şaşırmış	adj	A2	du	1367	
+transport	ulaşım; taşımak	n,v	B1	se	1368	
+appeal	cazibe; itiraz; başvurmak	n,v	B1	to	1369	
+appropriate	uygun	adj	A2	si	1370	
+device	cihaz	n	B1	tm	1371	
+drama	drama	n	A1	sa	1372	
+entry	giriş	n	B1	so	1373	
+era	çağ, dönem	n	B1	zs	1374	
+factor	etken	n	B2	so	1375	
+feed	beslemek	n,v	A1	hy	1376	
+golden	altın, altından	adj	A2	si	1377	
+grant	hibe; vermek	n,v	B1	is	1378	
+lawyer	avukat	n	A2	to	1379	
+mistake	hata	n	A2	so	1380	
+platform	platform	n	B1	tm	1381	
+pool	havuz	n	A1	sa	1382	
+route	güzergâh	n	B2	se	1383	
+schedule	program, takvim	n,v	A2	zs	1384	
+scientific	bilimsel	adj	A2	eg	1385	
+smoke	duman; sigara içmek	n,v	A1	vu	1386	
+squad	kadro, ekip	n	B2	sa	1387	
+teach	öğretmek	v	A1	eg	1388	
+abuse	kötüye kullanma; istismar	n	B2	to	1389	
+angry	kızgın	adj	A1	du	1390	
+candidate	aday	n	B2	to	1391	
+comfortable	rahat	adj	A2	si	1392	
+concern	endişe; ilgilendirmek	n,v	A2	du	1393	
+developing	gelişmekte olan	adj	B2	to	1394	
+discuss	tartışmak	v	A1	eg	1395	
+duty-free	gümrüksüz	adj	B1	se	1396	
+emotional	duygusal	adj	B1	du	1397	
+everywhere	her yerde	adv	A1	se	1398	
+facilities	tesisler	n	B2	se	1399	
+fox	tilki	n	B2	hy	1400	
+grown-up	yetişkin	adj,n	B2	in	1401	
+hole	delik	n	A1	so	1402	
+holiday	tatil	n	A1	se	1403	
+internal	iç, dahili	adj	B1	si	1404	
+laugh	gülmek	n,v	A1	du	1405	
+leg	bacak	n	A1	vu	1406	
+liberal	liberal	adj	B2	to	1407	
+lunch	öğle yemeği	n	A1	ye	1408	
+max	en fazla	n	A2	zs	1409	
+milk	süt	n	A1	ye	1410	
+pack	paketlemek; paket	n,v	A2	se	1411	
+payment	ödeme	n	B2	is	1412	
+perform	yerine getirmek; sahnelemek	v	A2	sa	1413	
+relatively	nispeten	adv	B1	so	1414	
+sector	sektör	n	B2	is	1415	
+snow	kar; kar yağmak	n,v	A1	do	1416	
+storm	fırtına	n	A2	do	1417	
+strike	grev; vurmak	n,v	A2	is	1418	
+studio	stüdyo	n	B1	sa	1419	
+weak	zayıf	adj	A2	si	1420	
+jersey	forma; kazak	adj,n	C1	gi	1421	
+actor	aktör	n	A1	sa	1422	
+advance	ilerlemek; avans	n,v	B1	so	1423	
+apartment	apartman dairesi	n	A2	ev	1424	
+chain	zincir	n	A2	is	1425	
+chapter	bölüm (kitap)	n	A2	eg	1426	
+confidence	özgüven	n	B1	du	1427	
+cook	aşçı; pişirmek	n,v	A1	ye	1428	
+cute	sevimli	adj	A1	si	1429	
+equal	eşit	adj,n,v	B1	to	1430	
+fake	sahte	adj	B1	si	1431	
+finance	finans	n,v	B1	is	1432	
+high-tech	yüksek teknoloji	adj	B2	tm	1433	
+identity	kimlik	n	B1	in	1434	
+journey	yolculuk	n	A2	se	1435	
+kitchen	mutfak	n	A1	ev	1436	
+maintain	sürdürmek; korumak	v	B1	fi	1437	
+measure	ölçmek; önlem	n,v	B1	zs	1438	
+numerous	çok sayıda	adj	B1	zs	1439	
+quiet	sessiz	adj,n	A1	si	1440	
+specifically	özellikle	adv	B2	so	1441	
+split	bölmek, ayrılmak	adj,n,v	A2	fi	1442	
+task	görev	n	A2	is	1443	
+urban	kentsel	adj	B2	se	1444	
+aircraft	uçak	n	B2	se	1445	
+approximately	yaklaşık olarak	adv	B1	zs	1446	
+argument	tartışma; argüman	n	A2	eg	1447	
+conflict	çatışma	n	B1	to	1448	
+corporate	kurumsal	adj	B2	is	1449	
+debate	tartışma, münazara	n	A2	to	1450	
+determined	kararlı	adj	B2	du	1451	
+distribution	dağıtım	n	B1	is	1452	
+escape	kaçmak	n,v	A2	fi	1453	
+fault	kusur, hata	n	A2	so	1454	
+fill	doldurmak	v	A1	fi	1455	
+friendly	arkadaş canlısı	adj	B2	du	1456	
+lay	yatırmak, sermek	v	B1	fi	1457	
+phase	aşama	n	B2	zs	1458	
+properly	düzgünce	adv	B1	so	1459	
+pure	saf	adj	B1	si	1460	
+revenue	gelir, hasılat	n	B2	is	1461	
+secure	güvenli; sağlamak	adj,v	B1	si	1462	
+smile	gülümseme; gülümsemek	n,v	A1	du	1463	
+strange	garip	adj	A1	si	1464	
+talent	yetenek	n	A2	sa	1465	
+temperature	sıcaklık	n	A2	do	1466	
+truck	kamyon	n	A1	se	1467	
+basically	temelde	adv	A2	so	1468	
+bird	kuş	n	A1	hy	1469	
+blame	suçlamak	n,v	A2	fi	1470	
+bowl	kase	n,v	A1	ye	1471	
+chicken	tavuk	n	A1	ye	1472	
+context	bağlam	n	A2	eg	1473	
+determine	belirlemek	v	B1	fi	1474	
+display	sergilemek; ekran	n,v	A2	tm	1475	
+experienced	deneyimli	adj	B1	is	1476	
+false	yanlış, sahte	adj	A1	si	1477	
+incredible	inanılmaz	adj	B1	si	1478	
+meat	et	n	A1	ye	1479	
+neck	boyun	n	A1	vu	1480	
+novel	roman; yeni	n	A2	sa	1481	
+obvious	bariz	adj	B1	si	1482	
+remaining	kalan	adj	B2	so	1483	
+shirt	gömlek	n	A1	gi	1484	
+slowly	yavaşça	adv	A2	so	1485	
+stadium	stadyum	n	A2	sa	1486	
+surgery	ameliyat	n	B1	vu	1487	
+vision	görme; vizyon	n	B1	vu	1488	
+worried	endişeli	adj	A2	du	1489	
+coverage	haber kapsamı; kapsam	n	C1	tm	1490	
+champion	şampiyon	n	B1	sa	1491	
+cream	krema; krem	adj,n	A1	ye	1492	
+crisis	kriz	n	B1	to	1493	
+editor	editör	n	A2	tm	1494	
+estimated	tahmini	adj	B2	zs	1495	
+giant	dev	adj	B1	si	1496	
+jail	hapishane	n	B1	to	1497	
+kingdom	krallık	n	A2	to	1498	
+literature	edebiyat	n	B1	sa	1499	
+mayor	belediye başkanı	n	B1	to	1500	
+minor	küçük, önemsiz	adj	B1	si	1501	
+opposite	karşı, zıt	adj,adv,n	A2	so	1502	
+orange	portakal; turuncu	adj,n	A1	ye	1503	
+selection	seçim, seçki	n	B1	so	1504	
+signal	sinyal	n,v	B1	tm	1505	
+stream	dere; yayın akışı	n,v	B1	do	1506	
+struggle	mücadele	n,v	B1	so	1507	
+suicide	intihar	n	B1	vu	1508	
+theme	tema	n	B2	sa	1509	
+tiny	minicik	adj	B1	si	1510	
+typically	tipik olarak	adv	B1	so	1511	
+unfortunately	maalesef	adv	A2	so	1512	
+usual	olağan	adj	A2	si	1513	
+wave	dalga; el sallamak	n,v	A2	do	1514	
+alcohol	alkol	n	B1	ye	1515	
+assembly	meclis; montaj	n	B2	to	1516	
+breakfast	kahvaltı	n	A1	ye	1517	
+bright	parlak; zeki	adj	A1	si	1518	
+capable	yetenekli	adj	B1	du	1519	
+combination	kombinasyon	n	B1	so	1520	
+conservative	muhafazakâr	adj	B1	to	1521	
+customer	müşteri	n	A2	is	1522	
+desire	arzu	n,v	B1	du	1523	
+draft	taslak	n	B2	eg	1524	
+drunk	sarhoş	adj	B1	ye	1525	
+essential	gerekli, temel	adj	B1	si	1526	Water is essential for life.
+fail	başarısız olmak	v	A2	fi	1527	
+familiar	tanıdık	adj	A2	si	1528	
+guilty	suçlu	adj	B1	to	1529	
+improved	geliştirilmiş	adj	B2	si	1530	
+largely	büyük ölçüde	adv	B1	so	1531	
+medium	orta	adj,n	B1	si	1532	
+perfectly	mükemmel şekilde	adv	A2	so	1533	
+recommend	tavsiye etmek	v	B1	fi	1534	
+relevant	ilgili	adj	B2	si	1535	
+seek	aramak, peşinde olmak	v	A2	fi	1536	
+solo	solo, tek başına	adj,adv,n	B2	sa	1537	
+ticket	bilet	n	A1	se	1538	
+unable	yapamayan	adj	B1	si	1539	
+upset	üzgün; üzmek	adj,v	A2	du	1540	
+wing	kanat	n	B1	hy	1541	
+bomb	bomba	n,v	B1	to	1542	
+creative	yaratıcı	adj	A2	sa	1543	
+cycle	döngü; bisiklet sürmek	n,v	B1	so	1544	
+educational	eğitici	adj	A2	eg	1545	
+entertainment	eğlence	n	A2	sa	1546	
+extreme	aşırı	adj	B1	si	1547	
+facility	tesis	n	B1	se	1548	
+goods	mallar	n	B1	is	1549	
+hang	asmak	n,v	B1	fi	1550	
+mainly	çoğunlukla	adv	A2	so	1551	
+maximum	azami	adj,n	B1	zs	1552	
+newspaper	gazete	n	A1	tm	1553	
+painting	tablo, resim	n	A1	sa	1554	
+republic	cumhuriyet	n	B1	to	1555	
+reserve	ayırtmak; yedek	n,v	B1	se	1556	
+row	sıra; kürek çekmek	n,v	A1	so	1557	
+salt	tuz	n	A2	ye	1558	
+scared	korkmuş	adj	B1	du	1559	
+statistics	istatistik	n	B2	eg	1560	
+switch	anahtar (elektrik); değiştirmek	n,v	B1	tm	1561	
+territory	bölge, toprak	n	B2	to	1562	
+threat	tehdit	n	B1	to	1563	
+affect	etkilemek	v	B1	fi	1564	
+armed	silahlı	adj	A2	to	1565	
+aside	bir kenara	adv	B1	so	1566	
+assistance	yardım	n	B1	so	1567	
+bell	zil	n	A1	ev	1568	
+blow	üflemek; darbe	n,v	A1	fi	1569	
+bond	bağ; tahvil	n	B1	in	1570	
+boyfriend	erkek arkadaş	n	A1	in	1571	
+careful	dikkatli	adj	A1	du	1572	
+corporation	şirket	n	B2	is	1573	
+cry	ağlamak; bağırmak	n,v	A1	du	1574	
+danger	tehlike	n	A2	so	1575	
+delivery	teslimat	n	B1	is	1576	
+deserve	hak etmek	v	B1	fi	1577	
+dollar	dolar	n	A1	is	1578	
+empty	boş	adj	A2	si	1579	
+gender	cinsiyet	n	A2	in	1580	
+instance	örnek	n	B1	so	1581	
+mile	mil	n	B1	zs	1582	
+motion	hareket; önerge	n	B2	so	1583	
+pacific	barışçıl	adj	A2	to	1584	
+prize	ödül	n	B1	sa	1585	
+reasonable	makul	adj	B1	si	1586	
+register	kayıt olmak	n,v	B1	eg	1587	
+resolution	çözüm; karar; çözünürlük	n	B2	so	1588	
+rural	kırsal	adj	B2	do	1589	
+saving	tasarruf	n	B2	is	1590	
+singing	şarkı söyleme	n	A2	sa	1591	
+typical	tipik	adj	B1	si	1592	
+universe	evren	n	B1	eg	1593	
+warning	uyarı	n	B1	so	1594	
+admit	kabul etmek, itiraf etmek	v	A2	fi	1595	
+attitude	tutum	n	A2	du	1596	
+branch	dal; şube	n,v	A2	do	1597	
+definition	tanım	n	B1	eg	1598	
+drawing	çizim	n	A2	sa	1599	
+favor	iyilik; lehine olmak	n	A2	in	1600	
+flag	bayrak	n	A1	to	1601	
+frame	çerçeve	n,v	A2	ev	1602	
+guest	misafir	n	A1	in	1603	
+heaven	cennet	n	B1	to	1604	
+independence	bağımsızlık	n	A2	to	1605	
+kiss	öpmek	n,v	A1	in	1606	
+load	yük; yüklemek	n,v	A2	is	1607	
+plot	olay örgüsü; komplo	n	B2	sa	1608	
+possibility	olasılık	n	B1	so	1609	
+recovery	iyileşme	n	B1	vu	1610	
+rent	kira; kiralamak	n,v	A2	ev	1611	
+replace	yerine koymak	v	A2	fi	1612	
+represent	temsil etmek	v	A2	fi	1613	
+senator	senatör	n	B2	to	1614	
+sentence	cümle; hüküm	n,v	A1	eg	1615	
+academic	akademik	adj	B1	eg	1616	
+academy	akademi	n	B1	eg	1617	
+accurate	doğru, kesin	adj	B1	si	1618	Accurate measurements are essential in engineering.
+achieve	başarmak	v	A2	fi	1619	
+afford	gücü yetmek	v	B1	is	1620	
+assume	varsaymak	v	B1	fi	1621	
+bottle	şişe	n,v	A1	ye	1622	
+bunch	demet; grup	n	B1	zs	1623	
+category	kategori	n	B1	so	1624	
+chat	sohbet etmek	n,v	A2	in	1625	
+cheese	peynir	n	A1	ye	1626	
+chemical	kimyasal	adj,n	A2	eg	1627	
+competitive	rekabetçi	adj	B1	is	1628	
+detail	ayrıntı	n	A2	so	1629	
+diet	diyet, beslenme	n	A2	vu	1630	
+fruit	meyve	n	A1	ye	1631	
+index	dizin, endeks	n	B2	eg	1632	
+item	öğe, ürün	n	A1	so	1633	
+lane	şerit; dar yol	n	A2	se	1634	
+mess	dağınıklık	n,v	B1	ev	1635	
+navy	donanma; lacivert	n	B2	to	1636	
+normally	normalde	adv	B1	so	1637	
+opposition	muhalefet	n	B1	to	1638	
+parent	ebeveyn	n	A1	in	1639	
+permanent	kalıcı	adj	B1	si	1640	
+personally	şahsen	adv	B1	so	1641	
+pleasure	zevk, memnuniyet	n	A1	du	1642	
+prefer	tercih etmek	v	A2	fi	1643	
+representative	temsilci	n	B1	to	1644	
+scheme	plan; düzen	n	B2	is	1645	
+shift	vardiya; kaydırmak	n,v	B1	is	1646	
+storage	depolama	n	B1	tm	1647	
+tank	tank; depo	n	B1	to	1648	
+tend	eğiliminde olmak	v	B1	fi	1649	
+tight	sıkı, dar	adj,adv	A1	si	1650	
+transportation	ulaşım	n	B1	se	1651	
+ultimately	nihayetinde	adv	B2	so	1652	Ultimately, the decision is yours.
+unlike	-in aksine	adj	A2	so	1653	
+weekly	haftalık	adj,adv	A2	zs	1654	
+yard	avlu; yarda	n	A1	ev	1655	
+basketball	basketbol	n	A1	sa	1656	
+button	düğme	n	A1	gi	1657	
+constitution	anayasa	n	B1	to	1658	
+consumer	tüketici	n	B1	is	1659	
+counter	tezgâh; karşı koymak	n,v	B1	is	1660	
+creation	yaratma, eser	n	B2	sa	1661	
+crown	taç	n	A2	to	1662	
+depression	depresyon; durgunluk	n	B1	vu	1663	
+describe	tarif etmek	v	A1	fi	1664	
+employment	istihdam	n	B1	is	1665	
+exclusive	özel; ayrıcalıklı	adj	B1	si	1666	
+excuse	bahane; affetmek	n,v	A1	du	1667	
+expert	uzman	adj,n	A2	is	1668	
+frequently	sık sık	adv	B1	zs	1669	
+golf	golf	n	A2	sa	1670	
+grace	zarafet	n	A2	du	1671	
+hopefully	umarım	adv	B1	du	1672	
+identify	tanımlamak	v	B2	fi	1673	
+importance	önem	n	A2	so	1674	
+latter	ikincisi, sonraki	adj,adv	A2	so	1675	
+manufacturing	imalat	n	B2	is	1676	
+object	nesne; itiraz etmek	n,v	B1	so	1677	
+pattern	desen; örüntü	n	B1	so	1678	
+personnel	personel	n	B2	is	1679	
+perspective	bakış açısı	n	B2	so	1680	
+pregnant	hamile	adj	B1	vu	1681	
+promote	teşvik etmek; terfi ettirmek	v	B1	is	1682	
+revolution	devrim	n	B2	to	1683	
+severe	şiddetli	adj	B1	si	1684	
+suppose	farz etmek	v	B1	fi	1685	
+tool	alet	n	A1	tm	1686	
+tournament	turnuva	n	B1	sa	1687	
+turkey	hindi	n	A1	hy	1688	
+victim	kurban, mağdur	n	B1	to	1689	
+premier	başbakan; birinci	adj,n	C1	to	1690	
+arrest	tutuklamak	n,v	B1	to	1691	
+attend	katılmak	v	B1	fi	1692	
+ban	yasak; yasaklamak	n,v	B2	to	1693	
+brilliant	parlak, harika	adj	A2	si	1694	
+carbon	karbon	n	B2	do	1695	
+circle	daire	n,v	A1	so	1696	
+concert	konser	n	A1	sa	1697	
+crash	kaza; çarpmak	n,v	B1	se	1698	
+deliver	teslim etmek	v	B1	is	1699	
+depth	derinlik	n	B1	zs	1700	
+deputy	vekil, yardımcı	n	B2	to	1701	
+dirty	kirli	adj	A1	si	1702	
+electronic	elektronik	adj	B1	tm	1703	
+error	hata	n	A2	tm	1704	
+existence	varoluş	n	B1	so	1705	
+expression	ifade	n	A2	eg	1706	
+factory	fabrika	n	A1	is	1707	
+interior	iç mekân	n	B2	ev	1708	
+joy	neşe	n	A2	du	1709	
+legislation	mevzuat	n	B2	to	1710	
+maintenance	bakım	n	B1	tm	1711	
+manner	tavır; tarz	n	A2	du	1712	
+mate	arkadaş, dost	n	B2	in	1713	
+nearby	yakındaki	adj,adv	B1	se	1714	
+noise	gürültü	n	A1	so	1715	
+origin	köken	n	B1	so	1716	
+panel	panel	n	B2	tm	1717	
+personality	kişilik	n	A2	du	1718	
+plate	tabak; plaka	n	A2	ye	1719	
+prepare	hazırlamak	v	A2	fi	1720	
+relief	rahatlama; yardım	n	B2	du	1721	
+resistance	direnç	n	B2	to	1722	
+retail	perakende	n	B1	is	1723	
+rice	pirinç	n	A1	ye	1724	
+roof	çatı	n	A2	ev	1725	
+self-confidence	özgüven	n	B2	du	1726	
+shame	utanç	n	B1	du	1727	
+somewhat	biraz	adv	B2	so	1728	
+surely	elbette	adv	B1	so	1729	
+tip	bahşiş; uç; ipucu	n,v	A2	so	1730	
+absolute	mutlak	adj,n	B1	si	1731	
+advertising	reklamcılık	n	A2	is	1732	
+baseball	beyzbol	n	A1	sa	1733	
+bathroom	banyo	n	A1	ev	1734	
+cable	kablo	n	B2	tm	1735	
+calm	sakin	adj	B1	du	1736	
+championship	şampiyonluk	n	A2	sa	1737	
+client	müşteri	n	B2	is	1738	
+constant	sabit, sürekli	adj	B2	si	1739	
+dumb	aptal	adj	B2	du	1740	
+empire	imparatorluk	n	B1	to	1741	
+exciting	heyecan verici	adj	A1	si	1742	
+expansion	genişleme	n	B2	is	1743	
+heavily	yoğun şekilde	adv	A2	so	1744	
+hide	saklamak	v	A1	fi	1745	
+incident	olay	n	B1	to	1746	
+manage	yönetmek; başarmak	v	A2	is	1747	
+print	basmak, yazdırmak	n,v	A2	tm	1748	
+quit	bırakmak	adj,v	A2	fi	1749	
+sight	görüş; manzara	n	A1	vu	1750	
+significantly	önemli ölçüde	adv	B2	so	1751	
+sing	şarkı söylemek	v	A1	sa	1752	
+weapon	silah	n	B1	to	1753	
+wet	ıslak	adj	A2	si	1754	
+widely	yaygın olarak	adv	A2	so	1755	
+worldwide	dünya çapında	adj,adv	A2	to	1756	
+anniversary	yıldönümü	n	A2	zs	1757	
+attractive	çekici	adj	A2	si	1758	
+bike	bisiklet	n	A1	se	1759	
+broad	geniş	adj	B1	si	1760	
+burn	yakmak, yanmak	n,v	A2	fi	1761	
+cake	kek, pasta	n	A1	ye	1762	
+closely	yakından	adv	B1	so	1763	
+constantly	sürekli	adv	B1	zs	1764	
+contest	yarışma	n,v	A1	sa	1765	
+hardly	neredeyse hiç	adv	A2	so	1766	
+hat	şapka	n	A1	gi	1767	
+height	boy, yükseklik	n	B1	zs	1768	
+hidden	gizli	adj	B1	si	1769	
+loud	yüksek sesli	adj,adv	B1	si	1770	
+marine	denizle ilgili	adj	B1	do	1771	
+motor	motor	n	B1	tm	1772	
+officially	resmen	adv	B1	to	1773	
+peak	zirve	n	B2	do	1774	
+portion	porsiyon; kısım	n	B2	ye	1775	
+princess	prenses	n	A1	to	1776	
+raw	çiğ, ham	adj	A2	ye	1777	
+reform	reform	n	B2	to	1778	
+respond	yanıt vermek	v	B1	fi	1779	
+retirement	emeklilik	n	B2	is	1780	
+sample	örnek, numune	n	A2	eg	1781	
+secondary	ikincil; orta (okul)	adj	B2	eg	1782	
+solar	güneş (enerjisi)	adj	B2	do	1783	
+somehow	bir şekilde	adv	B1	so	1784	
+suffering	acı çekme	n	B2	vu	1785	
+ultimate	nihai	adj	B2	si	1786	
+unknown	bilinmeyen	adj	A2	si	1787	
+attached	ekli; bağlı	adj	B2	si	1788	
+automatically	otomatik olarak	adv	A2	tm	1789	
+battery	pil, batarya	n	A2	tm	1790	
+blind	kör	adj	B1	vu	1791	
+breath	nefes	n	B1	vu	1792	
+brief	kısa; bilgilendirmek	adj,n,v	B1	si	1793	
+chest	göğüs; sandık	n	A2	vu	1794	
+conduct	yürütmek; davranış	n,v	B1	fi	1795	
+decade	on yıl	n	B2	zs	1796	
+destroy	yok etmek	v	A2	fi	1797	
+engaged	nişanlı; meşgul	adj	B1	in	1798	
+external	dış, harici	adj	B2	si	1799	
+fantasy	fantezi	n	B1	sa	1800	
+grab	kapmak	v	B1	fi	1801	
+immediate	acil, anında	adj	B1	zs	1802	
+introduction	giriş; tanıtma	n	B1	eg	1803	
+license	ruhsat vermek; lisans	v	A2	to	1804	
+paint	boya; boyamak	n,v	A1	sa	1805	
+pilot	pilot	n	A2	se	1806	
+pink	pembe	adj,n	A1	si	1807	
+presidential	başkanlık	adj	B2	to	1808	
+principal	okul müdürü; asıl	adj,n	A2	eg	1809	
+recognize	tanımak	v	B1	fi	1810	
+regularly	düzenli olarak	adv	A2	zs	1811	
+shipping	nakliye	n	B2	is	1812	
+singer	şarkıcı	n	A1	sa	1813	
+smoking	sigara içme	n	A1	vu	1814	
+steam	buhar	n	B1	tm	1815	
+survive	hayatta kalmak	v	A2	fi	1816	
+tall	uzun boylu	adj	A1	si	1817	
+therapy	terapi	n	B2	vu	1818	
+witness	tanık	n,v	B1	to	1819	
+debut	ilk çıkış	n,v	C1	sa	1820	
+adopted	evlat edinilmiş	adj	B2	in	1821	
+aim	amaç; hedeflemek	n,v	B1	so	1822	
+campus	kampüs	n	A2	eg	1823	
+cap	kep, şapka	n	A1	gi	1824	
+childhood	çocukluk	n	A2	in	1825	
+comedy	komedi	n	B1	sa	1826	
+commander	komutan	n	B2	to	1827	
+comparison	karşılaştırma	n	B1	eg	1828	
+defeat	yenilgi; yenmek	n,v	B1	sa	1829	
+democracy	demokrasi	n	B1	to	1830	
+detailed	ayrıntılı	adj	B2	si	1831	
+exact	kesin	adj,v	B1	si	1832	
+fee	ücret	n	A2	is	1833	
+injured	yaralı	adj	B2	vu	1834	
+lock	kilit; kilitlemek	n,v	A2	ev	1835	
+musical	müzikal	adj,n	A2	sa	1836	
+nose	burun	n	A1	vu	1837	
+organized	düzenli	adj	A2	si	1838	
+plastic	plastik	adj,n	A2	tm	1839	
+quote	alıntı; alıntılamak	n,v	B2	eg	1840	
+recording	kayıt	n	B1	tm	1841	
+suspect	şüpheli; şüphelenmek	n,v	B1	to	1842	
+swear	yemin etmek; küfretmek	v	B1	du	1843	
+tie	kravat; bağlamak	n,v	A2	gi	1844	
+trend	eğilim	n	B1	so	1845	
+valuable	değerli	adj	B1	si	1846	
+wealth	zenginlik	n	A2	is	1847	
+wise	bilge	adj	A2	du	1848	
+clinical	klinik	adj	C1	vu	1849	
+aged	yaşında; yaşlı	adj	A2	in	1850	
+approval	onay	n	B1	so	1851	
+bread	ekmek	n	A1	ye	1852	
+burning	yanan	adj	B1	si	1853	
+contain	içermek	v	B1	fi	1854	
+convention	kongre; gelenek	n	B2	to	1855	
+dancing	dans	n	A1	sa	1856	
+document	belge	n	B1	is	1857	
+employee	çalışan	n	B2	is	1858	
+engineer	mühendis	n,v	A1	is	1859	
+fairly	oldukça; adilce	adv	A2	so	1860	
+gang	çete	n	B2	to	1861	
+graduate	mezun; mezun olmak	n,v	A2	eg	1862	
+hanging	asılı	adj,n	B1	so	1863	
+inner	iç	adj	A2	si	1864	
+lift	asansör; kaldırmak	n,v	B1	ev	1865	
+marked	belirgin	adj	B1	si	1866	
+monthly	aylık	adj,adv	B1	zs	1867	
+neighborhood	mahalle	n	B1	se	1868	
+operate	çalıştırmak; ameliyat etmek	v	A2	tm	1869	
+outstanding	olağanüstü	adj	B1	si	1870	
+permission	izin	n	A2	so	1871	
+reply	cevap; cevaplamak	n,v	A2	tm	1872	
+rid	kurtulmak (get rid of)	v	B1	fi	1873	
+shoulder	omuz	n	A1	vu	1874	
+shower	duş; sağanak	n,v	A1	ev	1875	
+tower	kule	n	A1	se	1876	
+tradition	gelenek	n	A2	sa	1877	
+visual	görsel	adj	B1	sa	1878	
+well-organized	iyi organize	adj	B2	si	1879	
+wheel	tekerlek	n	A1	se	1880	
+appointment	randevu; atama	n	A2	is	1881	
+barely	ancak, zar zor	adv	B1	so	1882	
+bush	çalı	n	A2	do	1883	
+cabinet	dolap; kabine	n	B2	ev	1884	
+celebrate	kutlamak	v	A1	in	1885	
+chocolate	çikolata	n	A1	ye	1886	
+coal	kömür	n	B1	do	1887	
+contemporary	çağdaş	adj	B2	sa	1888	Contemporary art often divides opinion.
+criticism	eleştiri	n	B2	eg	1889	
+effectively	etkili şekilde	adv	B2	so	1890	
+extensive	kapsamlı	adj	B2	si	1891	
+formation	oluşum	n	B2	so	1892	
+gallery	galeri	n	A2	sa	1893	
+highway	otoyol	n	A2	se	1894	
+historic	tarihi	adj	B1	eg	1895	
+hunt	avlanmak	n,v	B1	hy	1896	
+improvement	gelişme	n	B1	so	1897	
+inch	inç	n,v	A2	zs	1898	
+initially	başlangıçta	adv	B1	zs	1899	
+junior	genç, alt kademe	adj	A2	is	1900	
+jury	jüri	n	B2	to	1901	
+monster	canavar	n	B1	sa	1902	
+philosophy	felsefe	n	B1	eg	1903	
+pride	gurur	n	A2	du	1904	
+repeat	tekrarlamak	v	A1	fi	1905	
+rough	kaba; pürüzlü	adj	B1	si	1906	
+settlement	yerleşim; uzlaşma	n	B1	to	1907	
+smell	koku; koklamak	n,v	A1	vu	1908	
+speaker	konuşmacı; hoparlör	n	A2	tm	1909	
+surrounding	çevredeki	adj	B1	se	1910	
+tone	ton	n,v	A2	sa	1911	
+topic	konu	n	A1	eg	1912	
+universal	evrensel	adj	B2	si	1913	
+vast	engin, çok geniş	adj	B1	si	1914	
+consistent	tutarlı	adj	B2	si	1915	
+earn	kazanmak (para)	v	A2	is	1916	
+finger	parmak	n	B1	vu	1917	
+guitar	gitar	n	A1	sa	1918	
+ignore	görmezden gelmek	v	B1	fi	1919	
+meal	öğün, yemek	n	A1	ye	1920	
+meanwhile	bu arada	adv	B1	zs	1921	
+naturally	doğal olarak	adv	B1	so	1922	
+necessarily	zorunlu olarak	adv	B2	so	1923	
+pants	pantolon	n	A1	gi	1924	
+partnership	ortaklık	n	B2	is	1925	
+percentage	yüzde, oran	n	B2	zs	1926	
+pocket	cep	n	A1	gi	1927	
+practical	pratik	adj	B1	si	1928	
+primarily	öncelikle	adv	B1	so	1929	
+rape	tecavüz	n,v	B2	to	1930	
+regardless	ne olursa olsun	adv	B2	so	1931	
+relative	akraba; göreceli	adj,n	B1	in	1932	
+rescue	kurtarmak	n,v	B1	fi	1933	
+rush	acele; acele etmek	n,v	A2	zs	1934	
+sharp	keskin	adj,adv	B1	si	1935	
+soccer	futbol	n	A1	sa	1936	
+stable	istikrarlı; ahır	adj	B1	si	1937	
+temporary	geçici	adj	B1	zs	1938	
+trick	hile; numara	n,v	A2	sa	1939	
+audio	ses (kaydı)	adj	A2	tm	1940	
+bone	kemik	n	A1	vu	1941	
+chart	grafik, çizelge	n,v	A2	eg	1942	
+circuit	devre; pist	n	B2	tm	1943	
+clothing	giyim	n	B2	gi	1944	
+complicated	karmaşık	adj	B1	si	1945	
+confused	kafası karışık	adj	A2	du	1946	
+defend	savunmak	v	B1	fi	1947	
+divided	bölünmüş	adj	B2	si	1948	
+everyday	günlük, sıradan	adj	A1	si	1949	
+extent	boyut, derece	n	B1	zs	1950	
+fishing	balıkçılık	n	A1	sa	1951	
+format	biçim; biçimlendirmek	n,v	B1	tm	1952	
+gap	boşluk, açık	n	B1	so	1953	
+gate	kapı (bahçe), geçit	n	A2	se	1954	
+harm	zarar; zarar vermek	n,v	A2	so	1955	
+household	hane	n	B1	ev	1956	
+immigration	göç (ülkeye)	n	B1	to	1957	
+impressive	etkileyici	adj	B1	si	1958	
+killer	katil	n	A2	to	1959	
+lesson	ders	n	A1	eg	1960	
+membership	üyelik	n	B1	in	1961	
+mirror	ayna	n	A2	ev	1962	
+mount	tırmanmak; monte etmek	n,v	B1	do	1963	
+occur	meydana gelmek	v	B1	fi	1964	
+parking	otopark, park etme	n	B1	se	1965	
+proposal	öneri, teklif	n	B1	is	1966	
+province	il, eyalet	n	B2	to	1967	
+recognition	tanınma; takdir	n	B2	so	1968	
+reputation	itibar	n	B1	is	1969	
+rolling	dalgalı; yuvarlanan	adj	B1	do	1970	
+shortly	yakında	adv	B1	zs	1971	
+strongly	şiddetle	adv	A2	so	1972	
+technique	teknik	n	B1	eg	1973	
+thin	ince, zayıf	adj	A1	si	1974	
+adventure	macera	n	A2	se	1975	
+argue	tartışmak; savunmak	v	A2	fi	1976	
+assessment	değerlendirme	n	B2	eg	1977	
+atmosphere	atmosfer, ortam	n	B1	do	1978	
+awful	korkunç	adj	A2	si	1979	
+bedroom	yatak odası	n	A1	ev	1980	
+belief	inanç	n	B1	du	1981	
+bound	bağlı; -e mecbur	adj	B1	si	1982	
+carefully	dikkatlice	adv	A1	so	1983	
+cloud	bulut	n	A1	do	1984	
+contrast	zıtlık	n	A2	so	1985	
+egg	yumurta	n	A1	ye	1986	
+element	öğe; element	n	B1	eg	1987	
+elsewhere	başka yerde	adv	A2	se	1988	
+establish	kurmak	v	A2	fi	1989	
+extension	uzatma; dahili hat	n	B2	so	1990	
+gear	vites; teçhizat	n	B2	tm	1991	
+hip	kalça; havalı	n	B1	vu	1992	
+loose	gevşek, bol	adj	A2	si	1993	
+moral	ahlaki; ders (hikâye)	adj,n	B1	du	1994	
+offensive	saldırgan; hakaret içeren	adj	B1	si	1995	
+pa	baba	n	B2	in	1996	
+package	paket	n	B1	is	1997	
+poverty	yoksulluk	n	B1	to	1998	
+qualified	nitelikli	adj	B1	is	1999	
+railway	demiryolu	n	B1	se	2000	
+grounds	gerekçe; arazi	n	C1	to		
+hence	bu nedenle	adv	C1	so		
+legacy	miras	n	C1	to		
+diversity	çeşitlilik	n	C1	to		
+sacrifice	fedakârlık; feda etmek	n,v	C1	du		
+carrier	taşıyıcı	n	C1	se		
+con	dolandırmak; dezavantaj	n,v	C1	so		
+collaboration	işbirliği	n	C1	is		
+corps	kolordu; birlik	n	C1	to		
+mechanism	mekanizma	n	C1	tm		
+quest	arayış	n	C1	so		
+isolated	izole, yalıtılmış	adj	C1	si		
+suspension	askıya alma; süspansiyon	n	C1	so		
+dominant	baskın	adj	C1	si		
+charter	tüzük; kiralamak	n,v	C1	to		
+amateur	amatör	adj,n	C1	sa		
+criteria	kriterler	n	C1	eg		
+transit	transit, geçiş	n	C1	se		
+scenario	senaryo	n	C1	so		
+sustainable	sürdürülebilir	adj	C1	do		
+bulk	büyük kısım; toptan	n	C1	zs		
+advisory	danışma	adj	C1	is		
+structural	yapısal	adj	C1	so		
+chill	serinlik; soğutmak	n,v	C1	do		
+compliance	uyum	n	C1	to		
+magnetic	manyetik	adj	C1	eg		
+marvel	hayran kalmak; harika	n,v	C1	du		
+vertical	dikey	adj	C1	zs		
+trauma	travma	n	C1	vu		
+self-conscious	çekingen, kendinden utanan	adj	C1	du		
+conviction	mahkûmiyet; inanç	n	C1	to		
+duration	süre	n	C1	zs		
+linear	doğrusal	adj	C1	eg		
+provisions	hükümler; erzak	n	C1	to		
+restoration	restorasyon	n	C1	sa		
+jurisdiction	yargı yetkisi	n	C1	to		
+facial	yüz ile ilgili	adj,n	C1	vu		
+contractor	yüklenici	n	C1	is		
+notable	kayda değer	adj	C1	si		
+hostile	düşmanca	adj	C1	si		
+ethical	etik	adj	C1	du		
+testament	vasiyet; kanıt	n	C1	to		
+elaborate	ayrıntılı; detaylandırmak	adj,v	C1	si		
+demo	tanıtım sürümü	n	C1	tm		
+hack	kesmek; sisteme sızmak	n,v	C1	tm		
+comply	uymak	v	C1	fi		
+thereby	böylece, bu sayede	adv	C1	so		He signed the contract, thereby accepting the terms.
+sentiment	duygu	n	C1	du		
+verdict	karar (mahkeme)	n	C1	to		
+peninsula	yarımada	n	C1	do		
+ego	ego	n	C1	du		
+fusion	kaynaşma, füzyon	n	C1	eg		
+aesthetic	estetik	adj	C1	sa		
+consultation	danışma	n	C1	is		
+inclusion	dahil etme	n	C1	to		
+premises	bina ve arazi	n	C1	is		
+harassment	taciz	n	C1	to		
+precision	kesinlik, hassasiyet	n	C1	tm		
+voluntary	gönüllü	adj	C1	to		
+crude	ham; kaba	adj	C1	si		
+fossil	fosil	n	C1	eg		
+speculation	spekülasyon, tahmin	n	C1	is		
+wicked	kötü, şeytani	adj	C1	du		
+sequel	devam filmi/kitabı	n	C1	sa		
+acoustic	akustik	adj	C1	sa		
+prophet	peygamber	n	C1	to		
+gig	konser; geçici iş	n	C1	sa		
+revealing	açığa vuran	adj	C1	si		
+portable	taşınabilir	adj,n	C1	tm		
+clan	klan, boy	n	C1	in		
+succession	ardıllık; art arda	n	C1	zs		
+inclusive	kapsayıcı	adj	C1	si		
+coupled	birleşmiş, eşleşmiş	adj	C1	so		
+substantially	önemli ölçüde	adv	C1	so		
+fraction	kesir; küçük bir kısım	n	C1	zs		
+circulation	dolaşım; tiraj	n	C1	vu		
+integral	ayrılmaz	adj	C1	si		
+salvation	kurtuluş	n	C1	to		
+synthetic	sentetik	adj	C1	eg		
+robust	sağlam	adj	C1	si		
+swap	takas etmek	n,v	C1	fi		
+profound	derin, büyük	adj	C1	si		The war had a profound effect on him.
+terrain	arazi	n	C1	do		
+acre	dönüm (akre)	n	C1	zs		
+descent	iniş; soy	n	C1	so		
+demographic	demografik	adj,n	C1	to		
+exterior	dış	n	C1	ev		
+pioneer	öncü	n,v	C1	eg		
+likelihood	olasılık	n	C1	so		
+suburban	banliyöye ait	adj	C1	se		
+withdrawn	içine kapanık	adj	C1	du		
+elevation	yükseklik	n	C1	do		
+juvenile	çocuk, genç	adj,n	C1	in		
+immense	muazzam	adj	C1	si		
+clutch	debriyaj; sıkıca tutmak	n,v	C1	se		
+credibility	güvenilirlik	n	C1	so		
+psychiatric	psikiyatrik	adj	C1	vu		
+gem	değerli taş	n	C1	is		
+prospective	muhtemel, olası	adj	C1	so		
+woo	gönlünü kazanmaya çalışmak	v	C1	in		
+irony	ironi	n	C1	eg		
+fatigue	yorgunluk	n	C1	vu		
+stretching	esneme	n	C1	vu		
+manipulation	manipülasyon	n	C1	du		
+obscure	belirsiz; gizlemek	adj,v	C1	si		
+niche	niş	n	C1	is		
+exploitation	sömürü	n	C1	to		
+atmospheric	atmosferik	adj	C1	do		
+violet	menekşe rengi	adj	C1	si		
+goose	kaz	n	C1	hy		
+organizational	örgütsel	adj	C1	is		
+vicious	acımasız	adj	C1	du		
+inherent	doğasında olan	adj	C1	si		Every investment has inherent risks.
+refreshing	ferahlatıcı	adj	C1	si		
+discourse	söylem	n	C1	eg		
+geological	jeolojik	adj	C1	eg		
+premise	öncül, varsayım	n	C1	eg		
+citation	alıntı, atıf	n	C1	eg		
+predecessor	selef	n	C1	is		
+privileged	ayrıcalıklı	adj	C1	to		
+retention	tutma, elde tutma	n	C1	is		
+injustice	adaletsizlik	n	C1	to		
+carpenter	marangoz	n	C1	is		
+inheritance	miras	n	C1	in		
+traumatic	travmatik	adj	C1	vu		
+faction	hizip	n	C1	to		
+rendering	yorumlama; çizim	n	C1	sa		
+strap	kayış	n,v	C1	gi		
+collaborative	işbirlikçi	adj	C1	is		
+alignment	hizalama	n	C1	tm		
+bliss	mutluluk	n	C1	du		
+render	hale getirmek; sunmak	v	C1	fi		
+compromised	tehlikeye girmiş	adj	C1	si		
+buffer	tampon	n,v	C1	tm		
+vegetation	bitki örtüsü	n	C1	do		
+continuity	süreklilik	n	C1	zs		
+offspring	yavru, döl	n	C1	hy		
+simplicity	sadelik	n	C1	si		
+prop	destek; sahne aksesuarı	n,v	C1	sa		
+maternal	anneye ait	adj	C1	in		
+contested	tartışmalı	adj	C1	si		
+credible	inandırıcı	adj	C1	si		
+norms	normlar	n	C1	to		
+twitch	seğirmek	n,v	C1	vu		
+bypass	atlamak, baypas	v	C1	fi		
+phenomenal	olağanüstü	adj	C1	si		
+forensic	adli	adj	C1	to		
+endorsement	onay, destek	n	C1	is		
+remotely	uzaktan	adv	C1	tm		
+specification	şartname, özellik	n	C1	tm		
+naive	saf	adj	C1	du		
+scrutiny	inceleme	n	C1	eg		
+stray	başıboş	adj,n,v	C1	hy		
+stoke	körüklemek	v	C1	fi		
+specimen	numune	n	C1	eg		
+sponsorship	sponsorluk	n	C1	is		
+persecution	zulüm	n	C1	to		
+insecure	güvensiz	adj	C1	du		
+voluntarily	gönüllü olarak	adv	C1	so		
+classy	şık	adj	C1	si		
+occupational	mesleki	adj	C1	is		
+lust	şehvet	n	C1	du		
+induction	uyum eğitimi; tümevarım	n	C1	eg		
+spontaneous	kendiliğinden	adj	C1	du		
+slack	gevşek	adj,n,v	C1	si		
+marginal	marjinal, sınırda	adj	C1	si		
+tract	bölge; yol (anatomi)	n	C1	vu		
+psychiatrist	psikiyatrist	n	C1	vu		
+genome	genom	n	C1	eg		
+meaningless	anlamsız	adj	C1	si		
+domination	hakimiyet	n	C1	to		
+apprentice	çırak	n,v	C1	is		
+purity	saflık	n	C1	si		
+apt	uygun; eğilimli	adj	C1	si		
+exodus	toplu göç	n	C1	to		
+preach	vaaz vermek	v	C1	to		
+realism	gerçekçilik	n	C1	sa		
+plaque	plaket	n	C1	sa		
+preacher	vaiz	n	C1	to		
+durable	dayanıklı	adj,n	C1	si		
+mutually	karşılıklı olarak	adv	C1	in		
+staple	temel ürün; zımba	n	C1	ye		
+protagonist	ana karakter	n	C1	sa		
+cite	alıntı yapmak	v	C1	eg		
+snail	salyangoz	n	C1	hy		
+muscular	kaslı	adj	C1	vu		
+commercially	ticari olarak	adv	C1	is		
+fixture	demirbaş; maç	n	C1	sa		
+demise	çöküş, son	n	C1	so		
+versatile	çok yönlü	adj	C1	si		
+ruthless	acımasız	adj	C1	du		
+indefinitely	süresiz	adv	C1	zs		
+posture	duruş	n,v	C1	vu		
+salvage	kurtarmak	v	C1	fi		
+anthropology	antropoloji	n	C1	eg		
+hypocrisy	ikiyüzlülük	n	C1	du		
+accustomed	alışkın	adj	C1	si		
+plausible	akla yatkın	adj	C1	si		His explanation sounded plausible.
+mythology	mitoloji	n	C1	sa		
+assertion	iddia	n	C1	eg		
+align	hizalamak	v	C1	fi		
+flick	fiske vurmak	v	C1	fi		
+portray	tasvir etmek	v	C1	sa		
+comprise	oluşmak, kapsamak	v	C1	fi		
+beforehand	önceden	adv	C1	zs		
+peasant	köylü	n	C1	in		
+fuse	kaynaştırmak; sigorta	v	C1	tm		
+sarcasm	alay	n	C1	du		
+demolition	yıkım	n	C1	se		
+resin	reçine	n	C1	do		
+pigeon	güvercin	n	C1	hy		
+hostility	düşmanlık	n	C1	du		
+tailor	terzi; uyarlamak	n,v	C1	gi		
+reminiscent	anımsatan	adj	C1	si		
+cavity	oyuk; çürük (diş)	n	C1	vu		
+isolate	izole etmek	v	C1	fi		
+climax	doruk	n	C1	sa		
+quarry	taş ocağı	n	C1	do		
+sarcastic	alaycı	adj	C1	du		
+degradation	bozulma	n	C1	do		
+prolific	üretken	adj	C1	si		
+ventilation	havalandırma	n	C1	ev		
+adjustable	ayarlanabilir	adj	C1	tm		
+sap	bitki özsuyu; tüketmek	n	C1	do		
+inherently	doğası gereği	adv	C1	so		
+plumbing	tesisat	n	C1	ev		
+conditional	koşullu	adj	C1	eg		
+calorie	kalori	n	C1	ye		
+cynical	alaycı, şüpheci	adj	C1	du		
+elastic	esnek; lastik	adj,n	C1	si		
+eccentric	eksantrik	adj,n	C1	du		
+liaison	irtibat	n	C1	is		
+rotate	döndürmek	v	C1	fi		
+resilience	dayanıklılık	n	C1	du		
+cloak	pelerin; örtmek	n	C1	gi		
+wary	temkinli	adj	C1	du		
+victorious	muzaffer	adj	C1	sa		
+immensely	son derece	adv	C1	so		
+intuitive	sezgisel	adj	C1	du		
+orchard	meyve bahçesi	n	C1	do		
+aquarium	akvaryum	n	C1	hy		
+craving	aşerme, şiddetli istek	n	C1	ye		
+superficial	yüzeysel	adj	C1	si		
+batter	hamur; hırpalamak	n,v	C1	ye		
+waterfront	sahil şeridi	n	C1	se		
+convict	mahkûm; mahkûm etmek	n,v	C1	to		
+complementary	tamamlayıcı	adj	C1	si		
+detrimental	zararlı	adj	C1	si		
+gypsy	Roman, çingene	n	C1	in		
+portrayal	tasvir	n	C1	sa		
+expire	süresi dolmak	v	C1	zs		
+intuition	sezgi	n	C1	du		
+screenplay	senaryo	n	C1	sa		
+conform	uymak	v	C1	fi		
+plaster	alçı; sıva	n,v	C1	ev		
+knowledgeable	bilgili	adj	C1	du		
+customary	alışılmış	adj	C1	si		
+flourish	gelişmek, serpilmek	n,v	C1	fi		
+heroine	kadın kahraman	n	C1	sa		
+sentimental	duygusal	adj	C1	du		
+reap	biçmek; elde etmek	v	C1	fi		
+recess	ara, tatil	n	C1	eg		
+numb	uyuşmuş	adj,v	C1	vu		
+maneuver	manevra	n,v	C1	se		
+characterization	karakterizasyon	n	C1	sa		
+quirky	tuhaf, ilginç	adj,n	C1	du		
+alleviate	hafifletmek	v	C1	fi		The drug alleviates pain within minutes.
+adrenaline	adrenalin	n	C1	vu		
+turmoil	kargaşa	n	C1	to		
+speculative	spekülatif	adj	C1	is		
+collaborate	işbirliği yapmak	v	C1	is		
+parasite	parazit	n	C1	hy		
+profoundly	derinden	adv	C1	so		
+oversee	denetlemek	v	C1	is		
+benign	iyi huylu; zararsız	adj	C1	vu		
+avid	hevesli, tutkulu	adj	C1	du		
+tedious	sıkıcı, usandırıcı	adj	C1	si		
+provoke	kışkırtmak	v	C1	fi		
+chilly	serin, soğuk	adj	C1	do		
+bribe	rüşvet; rüşvet vermek	n,v	C1	to		
+staggering	şaşırtıcı, sarsıcı	adj	C1	si		
+resilient	dayanıklı, çabuk toparlanan	adj	C1	du		
+canoe	kano	n	C1	sa		
+adjoining	bitişik	adj	C1	ev		
+lapse	kısa süreli hata; sona ermek	n,v	C1	zs		
+intellect	akıl, zekâ	n	C1	du		
+plunge	dalmak; ani düşüş	n,v	C1	fi		
+remorse	pişmanlık	n	C1	du		
+speculate	tahmin yürütmek	v	C1	fi		
+blockbuster	gişe rekortmeni	n	C1	sa		
+flashback	geçmişe dönüş	n	C1	sa		
+crave	şiddetle istemek	v	C1	du		
+apprenticeship	çıraklık	n	C1	is		
+graft	aşı (bitki); nakil; yolsuzluk	n,v	C1	vu		
+elusive	yakalanması zor	adj	C1	si		
+suffice	yetmek	v	C1	fi		
+confinement	kapatılma, hapis	n	C1	to		
+estimation	tahmin, kestirim	n	C1	zs		
+consultancy	danışmanlık	n	C1	is		
+anchored	demirli, bağlı	adj	C1	se		
+regulatory	düzenleyici	adj	C2	to		
+integration	entegrasyon, uyum	n	C2	to		
+counsel	danışmanlık; avukat	n	C2	to		
+muscle-bound	aşırı kaslı	adj	C2	vu		
+taste-maker	trend belirleyici	n	C2	sa		
+cognitive	bilişsel	adj	C2	eg		
+ore	cevher	n	C2	do		
+provincial	taşralı; il düzeyinde	adj	C2	to		
+merit	liyakat; hak etmek	n,v	C2	is		
+hull	gövde (gemi)	n	C2	se		
+bout	nöbet; maç	n	C2	vu		
+echo	yankı; yankılanmak	n,v	C2	so		
+tactical	taktiksel	adj	C2	to		
+herald	müjdelemek; haberci	n,v	C2	so		
+secular	laik	adj	C2	to		
+rhetoric	retorik	n	C2	eg		
+prone	eğilimli	adj	C2	si		
+accountability	hesap verebilirlik	n	C2	to		
+hypothesis	hipotez, varsayım	n	C2	eg		The results support the hypothesis.
+correlation	korelasyon, ilişki	n	C2	eg		
+commodity	emtia, mal	n	C2	is		
+scroll	parşömen; kaydırmak	n	C2	tm		
+legion	lejyon; çok sayıda	n	C2	to		
+autonomous	özerk	adj	C2	to		
+proposition	önerme; teklif	n	C2	eg		
+synthesis	sentez	n	C2	eg		
+wholly	tamamen	adv	C2	so		
+methodology	metodoloji	n	C2	eg		
+ironic	ironik	adj	C2	si		
+vicinity	civar	n	C2	se		
+cosmic	kozmik	adj	C2	eg		
+incumbent	görevdeki; yükümlü	adj,n	C2	to		
+corpse	ceset	n	C2	vu		
+spatial	uzamsal	adj	C2	eg		
+mesh	uyum sağlamak; ağ	v	C2	fi		
+solitary	yalnız	adj,n	C2	du		
+paramount	en önemli	adj	C2	si		
+reconciliation	uzlaşma	n	C2	to		
+tactic	taktik	n	C2	is		
+ad-lib	doğaçlama yapmak	v	C2	sa		
+proprietary	tescilli	adj	C2	is		
+malicious	kötü niyetli	adj	C2	du		
+helm	dümen; yönetim	n	C2	se		
+vocational	mesleki	adj	C2	eg		
+rift	çatlak; anlaşmazlık	n	C2	in		
+corpus	derlem	n	C2	eg		
+practitioner	uygulayıcı	n	C2	is		
+gale	fırtına	n	C2	do		
+nostalgia	nostalji	n	C2	du		
+hypothetical	varsayımsal	adj	C2	eg		
+proliferation	yayılma, çoğalma	n	C2	to		
+proportional	orantılı	adj	C2	zs		
+equilibrium	denge	n	C2	eg		
+authenticity	özgünlük	n	C2	si		
+scholarly	akademik, bilimsel	adj	C2	eg		
+transmitter	verici	n	C2	tm		
+blitz	yoğun saldırı/kampanya	n,v	C2	to		
+combustion	yanma	n	C2	eg		
+parameter	parametre	n	C2	eg		
+adhere	bağlı kalmak; yapışmak	v	C2	fi		
+eminent	seçkin, ünlü	adj	C2	si		
+induce	yol açmak	v	C2	fi		
+interrogation	sorgu	n	C2	to		
+subsidy	sübvansiyon	n	C2	is		
+curator	küratör	n	C2	sa		
+physiological	fizyolojik	adj	C2	vu		
+seismic	sismik	adj	C2	do		
+menace	tehdit	n	C2	to		
+residue	kalıntı	n	C2	eg		
+rebound	geri sekmek; ribaund	n,v	C2	sa		
+residual	kalan, artık	adj	C2	si		
+procedural	usule ilişkin	adj,n	C2	to		
+brink	eşik, kıyı	n	C2	so		
+mediation	arabuluculuk	n	C2	to		
+angular	köşeli	adj	C2	si		
+locomotive	lokomotif	n	C2	se		
+utilization	kullanım	n	C2	is		
+profitability	kârlılık	n	C2	is		
+reconcile	uzlaştırmak	v	C2	fi		
+annex	ilhak etmek; ek bina	n,v	C2	to		
+slab	kalın dilim, levha	n	C2	ev		
+choreography	koreografi	n	C2	sa		
+homestead	çiftlik evi	n	C2	ev		
+gravitational	yerçekimsel	adj	C2	eg		
+myriad	sayısız	adj	C2	zs		
+retrospective	geriye dönük	adj	C2	zs		
+anthology	antoloji	n	C2	sa		
+fabrication	uydurma; imalat	n	C2	is		
+hysterical	histerik	adj	C2	du		
+centralized	merkezi	adj	C2	to		
+intrinsic	içsel	adj	C2	si		
+vortex	girdap	n	C2	do		
+stabilize	dengelemek	v	C2	fi		
+diminish	azalmak, azaltmak	v	C2	fi		The noise diminished as we moved away.
+apostle	havari	n	C2	to		
+nostalgic	nostaljik	adj	C2	du		
+qualitative	nitel	adj	C2	eg		
+kinetic	kinetik	adj	C2	eg		
+contractual	sözleşmeye dayalı	adj	C2	is		
+lyrical	lirik	adj	C2	sa		
+stringent	katı, sıkı	adj	C2	si		
+bogus	sahte	adj	C2	si		
+hitch	bağlamak; otostop çekmek	v	C2	se		
+turret	taret, kule	n	C2	to		
+solitude	yalnızlık	n	C2	du		
+constrained	kısıtlı	adj	C2	si		
+austerity	kemer sıkma	n	C2	is		
+emulate	örnek almak	v	C2	fi		
+artifact	eser, yapıt	n	C2	eg		
+agile	çevik	adj	C2	si		
+pervasive	yaygın	adj	C2	si		
+melancholy	hüzün; hüzünlü	adj,n	C2	du		
+meteorological	meteorolojik	adj	C2	do		
+anonymity	anonimlik	n	C2	to		
+conglomerate	holding	n	C2	is		
+hinder	engellemek	v	C2	fi		Bad weather hindered the rescue.
+punitive	cezalandırıcı	adj	C2	to		
+electrode	elektrot	n	C2	tm		
+rhetorical	retorik	adj	C2	eg		
+hysteria	histeri	n	C2	du		
+misdemeanor	kabahat	n	C2	to		
+notoriously	kötü şöhretiyle	adv	C2	so		
+beneficiary	lehtar, yararlanan	n	C2	is		
+opaque	opak; anlaşılmaz	adj	C2	si		
+crippling	felç edici	adj	C2	si		
+conjecture	varsayım	n,v	C2	eg		
+palate	damak	n	C2	vu		
+all-encompassing	her şeyi kapsayan	adj	C2	si		
+ostensibly	görünüşte	adv	C2	so		
+pedestal	kaide	n	C2	sa		
+moor	bozkır; demirlemek	n	C2	do		
+hindsight	sonradan anlama	n	C2	zs		
+malice	kötü niyet	n	C2	du		
+informant	muhbir	n	C2	to		
+deficient	eksik, yetersiz	adj	C2	si		
+uncanny	tekinsiz	adj	C2	si		
+adept	usta	adj,n	C2	du		
+maverick	aykırı kişi	n	C2	in		
+additive	katkı maddesi	adj,n	C2	ye		
+deterrent	caydırıcı	n	C2	to		
+agility	çeviklik	n	C2	vu		
+treacherous	hain; tehlikeli	adj	C2	du		
+philanthropy	hayırseverlik	n	C2	to		
+redundancy	işten çıkarma; gereksizlik	n	C2	is		
+baroque	barok	adj	C2	sa		
+ethos	ahlak anlayışı	n	C2	to		
+embodiment	somut örnek	n	C2	so		
+disperse	dağıtmak	v	C2	fi		
+depressive	depresif	adj	C2	vu		
+denote	ifade etmek	v	C2	fi		
+perch	tünek; tünemek	n,v	C2	hy		
+clinch	kesinleştirmek	v	C2	fi		
+recourse	başvuru yolu	n	C2	to		
+collide	çarpışmak	v	C2	fi		
+archival	arşivsel	adj	C2	eg		
+diffuse	yaymak; dağınık	adj,v	C2	fi		
+conduit	kanal, boru	n	C2	tm		
+splinter	kıymık; parçalanmak	v	C2	fi		
+topography	topografya	n	C2	do		
+parasitic	asalak	adj	C2	hy		
+encompass	kapsamak	v	C2	fi		
+angst	kaygı	n	C2	du		
+dissemination	yayma	n	C2	tm		
+mercenary	paralı asker	n	C2	to		
+knack	beceri	n	C2	du		
+hamper	engellemek	v	C2	fi		
+brood	kara kara düşünmek; kuluçka	n,v	C2	hy		
+extant	günümüze ulaşan	adj	C2	si		
+antidote	panzehir	n	C2	vu		
+lament	yakınmak, yas tutmak	v	C2	du		
+impeccable	kusursuz	adj	C2	si		
+blight	felaket; mahvetmek	n,v	C2	do		
+denounce	kınamak	v	C2	to		
+overlay	üstüne kaplamak	v	C2	fi		
+euphoria	coşku	n	C2	du		
+jargon	jargon	n	C2	eg		
+nigh	yakın	adv	C2	zs		
+whirlwind	kasırga	n	C2	do		
+cinematography	sinematografi	n	C2	sa		
+meticulous	titiz	adj	C2	du		
+chronology	kronoloji	n	C2	zs		
+meteorology	meteoroloji	n	C2	do		
+calamity	felaket	n	C2	to		
+fruition	meyve verme, gerçekleşme	n	C2	so		
+armory	cephanelik	n	C2	to		
+hermit	münzevi	n	C2	in		
+eminence	üstünlük, saygınlık	n	C2	so		
+prolong	uzatmak	v	C2	fi		
+philanthropic	hayırsever	adj	C2	to		
+fallacy	safsata, yanılgı	n	C2	eg		
+mercantile	ticari	adj	C2	is		
+oblique	eğik; dolaylı	adj	C2	si		
+correlate	ilişkilendirmek	n,v	C2	fi		
+aptitude	yatkınlık	n	C2	du		
+unravel	çözmek	v	C2	fi		
+zoology	zooloji	n	C2	hy		
+indulgence	hoşgörü; keyif	n	C2	du		
+imposition	dayatma	n	C2	to		
+provocation	kışkırtma	n	C2	to		
+ornate	süslü	adj	C2	sa		
+notoriety	kötü şöhret	n	C2	so		
+perverse	sapkın; ters	adj	C2	du		
+plume	tüy; duman sütunu	n	C2	hy		
+assimilation	asimilasyon	n	C2	to		
+intermediary	aracı	n	C2	is		
+menacing	tehditkâr	adj	C2	si		
+sulphur	kükürt	n	C2	eg		
+arduous	zahmetli	adj	C2	si		
+promenade	gezinti yolu	n	C2	se		
+condone	göz yummak	v	C2	fi		
+proximal	yakın	adj	C2	vu		
+rapture	kendinden geçme	n	C2	du		
+embody	somutlaştırmak	v	C2	fi		
+autopilot	otomatik pilot	n	C2	se		
+attrition	yıpranma	n	C2	is		
+grievance	şikâyet	n	C2	to		
+exalted	yüce	adj	C2	si		
+hitherto	şimdiye kadar	adv	C2	zs		
+rife	yaygın, dolu	adj	C2	si		
+dispersal	dağılma	n	C2	so		
+avian	kuşlarla ilgili	adj	C2	hy		
+adhesion	yapışma	n	C2	eg		
+cordon	kordon altına almak	v	C2	to		
+instantaneous	anlık	adj	C2	zs		
+allotment	pay; hobi bahçesi	n	C2	is		
+modernism	modernizm	n	C2	sa		
+treachery	ihanet	n	C2	du		
+mediate	arabuluculuk yapmak	v	C2	fi		
+diligently	özenle	adv	C2	so		
+etching	gravür	n	C2	sa		
+proverbial	meşhur, atasözündeki	adj	C2	so		
+philanthropist	hayırsever	n	C2	in		
+mediocrity	vasatlık	n	C2	si		
+snippet	kısa parça	n	C2	so		
+condensation	yoğuşma	n	C2	do		
+burgeoning	hızla büyüyen	adj	C2	si		
+hoist	kaldırmak	v	C2	fi		
+tenacity	azim	n	C2	du		
+genomic	genomik	adj	C2	eg		
+abundantly	bolca	adv	C2	so		
+spire	kule sivrisi	n	C2	se		
+subsistence	geçim	n	C2	is		
+parable	mesel	n	C2	to		
+derelict	terk edilmiş	adj,n	C2	si		
+monastic	manastıra ait	adj	C2	to		
+gambit	hamle	n	C2	sa		
+epoxy	epoksi	n	C2	tm		
+rebuke	azarlamak	n,v	C2	fi		
+elasticity	esneklik	n	C2	eg		
+articulation	ifade etme; eklem	n	C2	eg		
+anthropological	antropolojik	adj	C2	eg		
+interlude	ara	n	C2	sa		
+wayward	dik başlı	adj	C2	du		
+remit	göndermek; görev alanı	v	C2	is		
+automate	otomatikleştirmek	v	C2	tm		
+cocoon	koza; korumak	v	C2	hy		
+venomous	zehirli	adj	C2	hy		
+huddle	toplanmak, sokulmak	n,v	C2	in		
+meticulously	titizlikle	adv	C2	so		
+nascent	yeni doğmakta olan	adj	C2	si		
+callous	duygusuz	adj	C2	du		
+testimonial	referans mektubu	n	C2	is		
+banish	sürgün etmek	v	C2	to		
+verbatim	kelimesi kelimesine	adj,adv	C2	eg		
+allegory	alegori	n	C2	sa		
+unequivocally	kesin olarak	adv	C2	so		
+egalitarian	eşitlikçi	adj,n	C2	to		
+succumb	yenik düşmek	v	C2	fi		
+palatable	lezzetli; kabul edilebilir	adj	C2	ye		
+solicit	talep etmek	v	C2	fi		
+intrinsically	özünde	adv	C2	so		
+dribble	top sürmek; salya akıtmak	n,v	C2	sa		
+averse	karşı, isteksiz	adj	C2	du		
+brim	ağzına kadar dolmak	v	C2	fi		
+gout	gut hastalığı	n	C2	vu		
+utilitarian	faydacı	adj	C2	to		
+materialism	materyalizm	n	C2	to		
+acreage	arazi genişliği	n	C2	do		
+meager	yetersiz	adj	C2	si		
+parochial	dar görüşlü	adj	C2	du		
+assimilate	özümsemek	v	C2	fi		
+counterproductive	ters tepen	adj	C2	si		
+belligerent	kavgacı	adj	C2	du		
+forfeiture	müsadere	n	C2	to		
+tenacious	azimli	adj	C2	du		
+ebb	çekilmek, azalmak	v	C2	fi		
+depraved	ahlaksız	adj	C2	du		
+emulation	öykünme	n	C2	so		
+magnate	kodaman	n	C2	is		
+methodological	yöntemsel	adj	C2	eg		
+insular	dar görüşlü; adaya ait	adj	C2	si		
+mariner	denizci	n	C2	se		
+deviant	sapkın	adj,n	C2	du		
+disseminate	yaymak	v	C2	fi		
+contagion	bulaşma	n	C2	vu		
+curate	derlemek (sergi)	v	C2	sa		
+scavenger	leş yiyen hayvan	n	C2	hy		
+resounding	yankılanan; kesin	adj	C2	si		
+jarring	rahatsız edici	adj	C2	si		
+confrontational	çatışmacı	adj	C2	du		
+abandon	terk etmek, vazgeçmek		B1	ak		They had to abandon the project due to lack of funds.
+abundant	bol, bereketli		B1	ak		The region has abundant natural resources.
+accelerate	hızlandırmak			ak		Automation can accelerate production.
+acquire	edinmek, elde etmek		B1	ak		Children acquire language naturally.
+adequate	yeterli		B2	ak		The evidence was not adequate to support the claim.
+adjacent	bitişik, komşu			ak		The factory is adjacent to the river.
+advocate	savunmak; savunucu			ak		Many experts advocate early diagnosis.
+ambiguous	belirsiz, çok anlamlı		B2	ak		The instructions were ambiguous.
+anticipate	öngörmek, beklemek		B2	ak		We anticipate a rise in demand.
+apparent	açık, belli; görünürdeki		B1	ak		It soon became apparent that the plan had failed.
+arbitrary	keyfi, gelişigüzel			ak		The decision seemed arbitrary.
+assess	değerlendirmek		B2	ak		Engineers assess the risk before starting.
+attribute	atfetmek; özellik		B2	ak		He attributes his success to hard work.
+beneficial	faydalı		B2	ak		Regular exercise is beneficial to health.
+bias	önyargı, taraflılık			ak		The study was criticised for its bias.
+comprehensive	kapsamlı		B2	ak		The report gives a comprehensive overview.
+compulsory	zorunlu		B2	ak		Education is compulsory until the age of 16.
+concise	kısa ve öz			ak		Keep your answer concise.
+consequently	sonuç olarak		B1	ak		Demand fell; consequently, prices dropped.
+considerable	hatırı sayılır, önemli		B1	ak		The repair took a considerable amount of time.
+constraint	kısıt, sınırlama		C1	ak		Budget constraints delayed the project.
+controversial	tartışmalı		B1	ak		The new law is highly controversial.
+crucial	çok önemli, kritik		B2	ak		Timing is crucial in this process.
+deliberately	kasten, bilerek		B2	ak		The fire was started deliberately.
+deteriorate	kötüleşmek			ak		His health began to deteriorate.
+distinguish	ayırt etmek		B1	ak		It is hard to distinguish between the twins.
+diverse	çeşitli, farklı		B1	ak		The city has a diverse population.
+eliminate	ortadan kaldırmak		B1	ak		The new design eliminates vibration.
+emerge	ortaya çıkmak		B1	ak		New evidence has emerged.
+enhance	geliştirmek, artırmak		B2	ak		The update enhances system performance.
+enormous	muazzam, devasa		A2	ak		An enormous amount of data was collected.
+evaluate	değerlendirmek		B2	ak		We need to evaluate the results carefully.
+evident	açık, belli		B1	ak		It was evident that he was tired.
+exaggerate	abartmak		B2	ak		The media tends to exaggerate risks.
+feasible	uygulanabilir			ak		Is the plan financially feasible?
+fluctuate	dalgalanmak		C2	ak		Prices fluctuate throughout the year.
+foster	teşvik etmek, beslemek			ak		Schools should foster creativity.
+fundamental	temel, esaslı		B2	ak		There is a fundamental flaw in the design.
+hazardous	tehlikeli		B2	ak		Hazardous waste must be stored safely.
+implement	uygulamak		B2	ak		The company implemented a new system.
+inevitable	kaçınılmaz		B1	ak		Change is inevitable.
+initiate	başlatmak			ak		The government initiated reforms.
+mitigate	hafifletmek, azaltmak			ak		Measures were taken to mitigate the damage.
+nevertheless	yine de, buna rağmen		B1	ak		It was risky; nevertheless, they continued.
+notion	kavram, fikir		B1	ak		The notion of free will is debated.
+obsolete	modası geçmiş, kullanılmayan			ak		The old equipment is now obsolete.
+obtain	elde etmek		B1	ak		Permission must be obtained in advance.
+persistent	ısrarcı, kalıcı		B2	ak		A persistent cough should be checked.
+predominantly	ağırlıklı olarak			ak		The workforce is predominantly young.
+prevalent	yaygın			ak		The disease is prevalent in tropical areas.
+prominent	önde gelen, belirgin		B1	ak		She is a prominent scientist.
+reluctant	isteksiz		B2	ak		He was reluctant to admit his mistake.
+scarce	kıt, az bulunan			ak		Water is scarce in the desert.
+subsequent	sonraki			ak		Subsequent tests confirmed the results.
+substantial	önemli, büyük miktarda		B1	ak		There was a substantial increase in sales.
+sustain	sürdürmek; (zarar) görmek		B2	ak		The economy cannot sustain this growth.
+undergo	geçirmek, maruz kalmak		B1	ak		The machine will undergo maintenance.
+vulnerable	savunmasız, hassas			ak		Older systems are vulnerable to attacks.
+whereas	oysa, -iken		B2	ak		Some prefer tea, whereas others prefer coffee.
+ant	karınca	n	B1	hy		
+bee	arı	n	A1	hy		
+butterfly	kelebek	n	A1	hy		
+camel	deve	n	B1	hy		
+cow	inek	n	A1	hy		
+crocodile	timsah	n	B2	hy		
+deer	geyik	n	B2	hy		
+dolphin	yunus	n	B1	hy		
+donkey	eşek	n	B2	hy		
+duck	ördek	n	A2	hy		
+eagle	kartal	n	B2	hy		
+elephant	fil	n	A2	hy		
+frog	kurbağa	n	A1	hy		
+giraffe	zürafa	n	B1	hy		
+goat	keçi	n	B2	hy		
+hen	tavuk (dişi)	n	A2	hy		
+insect	böcek	n	A2	hy		
+kangaroo	kanguru	n	B2	hy		
+lion	aslan	n	A1	hy		
+monkey	maymun	n	A1	hy		
+mosquito	sivrisinek	n	B1	hy		
+mouse	fare	n	A1	hy		
+owl	baykuş	n	B2	hy		
+parrot	papağan	n	B1	hy		
+penguin	penguen	n	B2	hy		
+pet	evcil hayvan	n	A1	hy		
+pig	domuz	n	A1	hy		
+rabbit	tavşan	n	A1	hy		
+rat	sıçan	n	A1	hy		
+shark	köpekbalığı	n	B1	hy		
+sheep	koyun	n	A1	hy		
+snake	yılan	n	A1	hy		
+spider	örümcek	n	B1	hy		
+tiger	kaplan	n	A1	hy		
+tortoise	kara kaplumbağası	n	B2	hy		
+turtle	kaplumbağa	n	B1	hy		
+whale	balina	n	B1	hy		
+wolf	kurt	n	B2	hy		
+zebra	zebra	n	B2	hy		
+puppy	köpek yavrusu	n	B1	hy		
+kitten	kedi yavrusu	n	B1	hy		
+lamb	kuzu; kuzu eti	n	B1	hy		
+bull	boğa	n	B1	hy		
+calf	buzağı; baldır	n	B1	hy		
+cattle	sığır	n	B1	hy		
+worm	solucan	n	B2	hy		
+squirrel	sincap	n	B1	hy		
+bat	yarasa; sopa	n	A1	hy		
+swan	kuğu	n	B2	hy		
+crow	karga	n	B1	hy		
+hawk	şahin	n	B2	hy		
+lizard	kertenkele	n	B2	hy		
+octopus	ahtapot	n	B2	hy		
+crab	yengeç	n	B2	hy		
+lobster	ıstakoz	n	B2	hy		
+salmon	somon	n	B1	hy		
+beetle	böcek (kınkanatlı)	n	B2	hy		
+cockroach	hamamböceği	n	B2	hy		
+hamster	hamster	n	A2	hy		
+pony	midilli	n	A2	hy		
+panda	panda	n	A2	hy		
+leopard	leopar	n	B2	hy		
+cheetah	çita	n	B2	hy		
+gorilla	goril	n	B1	hy		
+rhinoceros	gergedan	n	B2	hy		
+hippo	su aygırı	n	B1	hy		
+banana	muz	n	A1	ye		
+bean	fasulye	n	A1	ye		
+beef	sığır eti	n	A1	ye		
+biscuit	bisküvi	n	A1	ye		
+butter	tereyağı	n	A1	ye		
+cabbage	lahana	n	B1	ye		
+carrot	havuç	n	A2	ye		
+cereal	tahıl; mısır gevreği	n	A2	ye		
+cherry	kiraz	n	B2	ye		
+chips	patates kızartması / cips	n	A2	ye		
+coconut	hindistancevizi	n	B2	ye		
+cookie	kurabiye	n	A1	ye		
+corn	mısır	n	A1	ye		
+cucumber	salatalık	n	B1	ye		
+dessert	tatlı	n	A2	ye		
+flour	un	n	A2	ye		
+garlic	sarımsak	n	A2	ye		
+grape	üzüm	n	A1	ye		
+honey	bal	n	A2	ye		
+jam	reçel	n	A2	ye		
+juice	meyve suyu	n	A1	ye		
+lemon	limon	n	A2	ye		
+lettuce	marul	n	B1	ye		
+mango	mango	n	B2	ye		
+melon	kavun	n	A2	ye		
+mushroom	mantar	n	A2	ye		
+noodle	erişte	n	A2	ye		
+nut	kuruyemiş, fındık	n	B2	ye		
+olive	zeytin	n	B2	ye		
+onion	soğan	n	A2	ye		
+pasta	makarna	n	A2	ye		
+peach	şeftali	n	B2	ye		
+pear	armut	n	A2	ye		
+pepper	biber	n	A2	ye		
+pie	turta	n	B1	ye		
+pineapple	ananas	n	B1	ye		
+pizza	pizza	n	A1	ye		
+potato	patates	n	A1	ye		
+pumpkin	balkabağı	n	B2	ye		
+salad	salata	n	A1	ye		
+sandwich	sandviç	n	A1	ye		
+sauce	sos	n	A2	ye		
+sausage	sosis	n	A2	ye		
+soup	çorba	n	A1	ye		
+spinach	ıspanak	n	B1	ye		
+steak	biftek	n	A2	ye		
+strawberry	çilek	n	B1	ye		
+tomato	domates	n	A1	ye		
+vegetable	sebze	n	A1	ye		
+vinegar	sirke	n	B2	ye		
+yogurt	yoğurt	n	A1	ye		
+omelette	omlet	n	A2	ye		
+pork	domuz eti	n	B1	ye		
+bacon	domuz pastırması	n	B1	ye		
+watermelon	karpuz	n	A2	ye		
+apricot	kayısı	n	B2	ye		
+fig	incir	n	B2	ye		
+lentil	mercimek	n	B2	ye		
+spice	baharat	n	B1	ye		
+cinnamon	tarçın	n	B2	ye		

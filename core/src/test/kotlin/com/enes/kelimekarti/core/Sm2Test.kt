@@ -20,12 +20,19 @@ class Sm2Test {
         assertEquals(2.36, s.easeFactor, eps)
     }
 
-    @Test fun unknownResetsRepetitionsButKeepsEase() {
+    @Test fun unknownResetsRepetitionsAndAppliesLapsePenalty() {
         val learned = Sm2State(repetitions = 4, intervalDays = 40, easeFactor = 2.2)
         val s = Sm2.review(learned, Answer.UNKNOWN)
         assertEquals(0, s.repetitions)
         assertEquals(1, s.intervalDays)
-        assertEquals(2.2, s.easeFactor, eps)
+        assertEquals(2.0, s.easeFactor, eps)
+    }
+
+    @Test fun goodKeepsEaseAndGrowsInterval() {
+        var s = Sm2State()
+        repeat(3) { s = Sm2.review(s, Answer.GOOD) }
+        assertEquals(2.5, s.easeFactor, eps)
+        assertEquals(15, s.intervalDays) // 1 → 6 → ceil(6 × 2.5)
     }
 
     @Test fun easeNeverDropsBelowMinimum() {

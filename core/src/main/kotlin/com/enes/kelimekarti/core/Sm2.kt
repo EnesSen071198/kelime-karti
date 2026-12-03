@@ -10,29 +10,32 @@ data class Sm2State(
     val easeFactor: Double = 2.5,
 )
 
-/** Widget'taki üç buton ve SM-2 kalite (quality, 0–5) karşılıkları. */
+/** Cevap butonları ve SM-2 kalite (quality, 0–5) karşılıkları. */
 enum class Answer(val quality: Int) {
-    UNKNOWN(1), // Bilmiyorum
+    UNKNOWN(1), // Bilemedim
     HARD(3),    // Zor hatırladım
-    EASY(5),    // Kolay
+    GOOD(4),    // Bildim
+    EASY(5),    // Çok kolay
 }
 
 /**
  * Klasik SM-2 (SuperMemo-2, P. Wozniak 1987).
  *
- * - q < 3: tekrar sayısı sıfırlanır, aralık 1 gün, kolaylık katsayısı (EF) değişmez.
+ * - q < 3: tekrar sayısı sıfırlanır, aralık 1 gün. Klasik SM-2'den farklı olarak (Anki'deki gibi)
+ *   EF 0.20 düşürülür; yoksa sadece "Bildim/Bilemedim" ile çalışan widget'ta EF hiç değişmezdi.
  * - q >= 3: aralık 1 → 6 → önceki aralık × EF (yukarı yuvarlanır), ardından EF güncellenir.
  * - EF en az 1.3 olur.
  */
 object Sm2 {
     const val MIN_EASE = 1.3
+    const val LAPSE_PENALTY = 0.2
     const val DAY_MILLIS = 24L * 60 * 60 * 1000
 
     fun review(state: Sm2State, quality: Int): Sm2State {
         require(quality in 0..5) { "quality 0..5 olmalı: $quality" }
 
         if (quality < 3) {
-            return state.copy(repetitions = 0, intervalDays = 1)
+            return Sm2State(0, 1, max(MIN_EASE, state.easeFactor - LAPSE_PENALTY))
         }
 
         val repetitions = state.repetitions + 1

@@ -6,7 +6,7 @@ import com.enes.kelimekarti.widget.WidgetScheduler
 class KelimeApp : Application() {
     override fun onCreate() {
         super.onCreate()
-        // Saatlik kelime değişimi: uygulama her açıldığında KEEP ile güvenceye alınır.
-        WidgetScheduler.scheduleHourly(this)
+        // Widget kelime değişimi: uygulama her açıldığında KEEP ile güvenceye alınır.
+        WidgetScheduler.schedule(this)
     }
 }

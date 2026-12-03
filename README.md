@@ -1,50 +1,34 @@
-# Kelime Kartı — Saatlik Kelime Widget'ı
+# Kelime Kartı
 
-Ana ekranda her saat yeni bir İngilizce kelime gösteren, dokununca anlamını açan ve arkada **SM-2 aralıklı tekrar (spaced repetition)** çalıştıran Android uygulaması.
+Ana ekranda sürekli yeni İngilizce kelime gösteren widget'lı kelime uygulaması (Android).
+
+- **Widget:** 15 dk–2 saatte bir kelime değişir. Yeni kelimede **Biliyorum / Öğreneceğim**, tekrardaki kelimede **Bilemedim / Bildim**. Üstte 🔥 seri.
+- **Kartlar:** Ön yüz kelime, arka yüz Türkçe anlam + örnek; SM-2 ile Bilemedim / Zor / İyi / Kolay.
+- **Kategoriler:** Sıklık (100–2000), 19 konu, CEFR A1–C2, kendi listen (Quizlet/CSV).
+- **Seri ve hedef:** Gün içinde ≥1 cevap = seri günü; günlük hedef 5–30.
 
 ## Mimari
 
-| Katman | Teknoloji | Dosya |
+| Katman | Teknoloji | Yer |
 |---|---|---|
-| SM-2 algoritması + liste ayrıştırıcı | Saf Kotlin (`:core`, Android'siz, birim testli) | `core/` |
-| Veritabanı | Room | `app/.../data/` |
-| Widget | Jetpack Glance (AppWidget) | `app/.../widget/WordWidget.kt` |
-| Saatlik değişim | WorkManager (PeriodicWork, 1 saat) | `app/.../widget/WidgetScheduler.kt` |
-| Uygulama ekranı | Jetpack Compose (Material 3) | `app/.../ui/MainActivity.kt` |
+| SM-2, seri, liste ayrıştırıcı | Saf Kotlin, birim testli | `core/` |
+| Veritabanı | Room (kartlar + günlük etkinlik) | `app/.../data/` |
+| Widget | Jetpack Glance | `app/.../widget/` |
+| Zamanlayıcı | WorkManager | `app/.../widget/WidgetScheduler.kt` |
+| Arayüz | Jetpack Compose, Material 3 | `app/.../ui/` |
+| Kelime verisi | `app/src/main/assets/words.tsv` | |
 
-## Widget akışı
+## Derleme
 
-1. Widget bir kelime gösterir (sıra: vakti gelmiş tekrar → yeni kelime → en yakın tekrar).
-2. Kelimeye dokun → anlam + örnek cümle açılır.
-3. **Bilmiyorum / Zor / Kolay** → SM-2 güncellenir, hemen sıradaki kelime gelir.
-4. Hiç dokunmazsan her saat başka kelimeye geçer (SM-2 puanı değişmez, kelime sırada bekler).
+`main` dalına her gönderimde GitHub Actions: testler → debug APK → (anahtar secret'ları varsa) imzalı AAB → Releases/`latest`.
 
-| Buton | SM-2 kalite (q) | Etki |
-|---|---|---|
-| Bilmiyorum | 1 | Tekrar sayısı sıfırlanır, 1 gün sonra tekrar gelir |
-| Zor | 3 | Aralık büyür, kolaylık katsayısı (EF) −0.14 |
-| Kolay | 5 | Aralık büyür, EF +0.10 |
+Yayın adımları: [PLAY_STORE.md](PLAY_STORE.md)
 
-Aralıklar: 1 gün → 6 gün → önceki aralık × EF.
+## Kelime verisi kaynakları ve lisans
 
-## Kelime listesi içe aktarma
+- **CEFR seviyeleri:** The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. http://www.cefr-j.org/ (ücretsiz ticari kullanım, atıf şartıyla) — https://github.com/openlanguageprofiles/olp-en-cefrj
+- **C1/C2:** Octanove Vocabulary Profile C1/C2 v1.0, Octanove Labs — CC BY-SA 4.0
+- **Sıklık sırası:** wordfreq (Robyn Speer) — veri CC BY-SA 4.0
+- **Türkçe anlamlar, konu etiketleri** ve listede olmayan birkaç kelimenin seviyesi bu proje için hazırlanmıştır.
 
-Uygulamada **"CSV / Quizlet listesi içe aktar"** butonu. Desteklenen biçimler (ayraç her satırda otomatik bulunur):
-
-```
-abandon<TAB>terk etmek            ← Quizlet "Dışa aktar" varsayılanı
-abandon,terk etmek,örnek cümle    ← CSV (tırnaklı alanlar desteklenir)
-abandon;terk etmek
-abandon - terk etmek
-```
-
-Quizlet'ten almak için: Set → `…` → **Dışa aktar (Export)** → metni kopyala → `.txt` olarak kaydet → telefona at → içe aktar.
-
-## Çalıştırma
-
-1. Android Studio (Ladybug 2024.2 veya üstü) → **Open** → bu klasör.
-2. Gradle senkronizasyonu bitince telefonu USB ile bağla (Geliştirici seçenekleri → USB hata ayıklama açık).
-3. ▶ Run. Uygulamada "Örnek e-YDS listesi" (72 kelime) ile hemen deneyebilirsin.
-4. "Widget ekle" butonu veya ana ekrana uzun bas → Widget'lar → Kelime Kartı.
-
-Çekirdek testleri: `./gradlew :core:test`
+`words.tsv` bu kaynaklardan türetildiği için **CC BY-SA 4.0** lisanslıdır. Uygulama kodu ayrı tutulmuştur.

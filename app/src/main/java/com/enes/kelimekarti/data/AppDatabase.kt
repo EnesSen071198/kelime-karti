@@ -5,7 +5,7 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 
-@Database(entities = [CardEntity::class], version = 1, exportSchema = false)
+@Database(entities = [CardEntity::class, ActivityEntity::class], version = 2, exportSchema = false)
 abstract class AppDatabase : RoomDatabase() {
     abstract fun cardDao(): CardDao
 
@@ -13,9 +13,11 @@ abstract class AppDatabase : RoomDatabase() {
         @Volatile private var instance: AppDatabase? = null
 
         fun get(context: Context): AppDatabase = instance ?: synchronized(this) {
-            instance ?: Room.databaseBuilder(
-                context.applicationContext, AppDatabase::class.java, "kelime.db"
-            ).build().also { instance = it }
+            instance ?: Room.databaseBuilder(context.applicationContext, AppDatabase::class.java, "kelime.db")
+                // Yayın öncesi sürüm: şema değişince eski test verisi silinir.
+                // ⚠️ Play'de yayınlandıktan sonra bunun yerine Migration yazılmalı.
+                .fallbackToDestructiveMigration()
+                .build().also { instance = it }
         }
     }
 }

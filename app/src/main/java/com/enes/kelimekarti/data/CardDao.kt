@@ -7,6 +7,11 @@ import androidx.room.Query
 import androidx.room.Update
 import kotlinx.coroutines.flow.Flow
 
+private const val FILTER =
+    "(:topic IS NULL OR topic = :topic) AND (:level IS NULL OR level = :level) " +
+        "AND (:maxRank IS NULL OR (freqRank IS NOT NULL AND freqRank <= :maxRank)) " +
+        "AND (:mineOnly = 0 OR builtin = 0)"
+
 @Dao
 interface CardDao {
     @Insert(onConflict = OnConflictStrategy.IGNORE)
@@ -18,24 +23,44 @@ interface CardDao {
     @Query("SELECT * FROM cards WHERE id = :id")
     suspend fun byId(id: Long): CardEntity?
 
-    @Query("SELECT * FROM cards ORDER BY dueAt ASC, id ASC")
+    @Query("SELECT COUNT(*) FROM cards WHERE builtin = 1")
+    suspend fun builtinCount(): Int
+
+    @Query("SELECT * FROM cards")
     fun observeAll(): Flow<List<CardEntity>>
 
-    /** 1) Vakti gelmiş tekrarlar, en gecikmiş önce. */
+    /** 1) Vakti gelmiş tekrar */
+    @Query("SELECT * FROM cards WHERE status = 1 AND dueAt <= :now AND id != :excludeId AND $FILTER ORDER BY dueAt LIMIT 1")
+    suspend fun nextDue(now: Long, excludeId: Long, topic: String?, level: String?, maxRank: Int?, mineOnly: Boolean): CardEntity?
+
+    /** 2) Yeni kelime: sıklık sırasıyla (en sık önce) */
     @Query(
-        "SELECT * FROM cards WHERE lastReviewedAt IS NOT NULL AND dueAt <= :now AND id != :excludeId " +
-            "ORDER BY dueAt ASC LIMIT 1"
+        "SELECT * FROM cards WHERE status = 0 AND id != :excludeId AND $FILTER " +
+            "ORDER BY CASE WHEN freqRank IS NULL THEN 1 ELSE 0 END, freqRank, id LIMIT 1"
     )
-    suspend fun nextDue(now: Long, excludeId: Long): CardEntity?
+    suspend fun nextNew(excludeId: Long, topic: String?, level: String?, maxRank: Int?, mineOnly: Boolean): CardEntity?
 
-    /** 2) Hiç görülmemiş yeni kartlar, içe aktarma sırasıyla. */
-    @Query("SELECT * FROM cards WHERE lastReviewedAt IS NULL AND id != :excludeId ORDER BY id ASC LIMIT 1")
-    suspend fun nextNew(excludeId: Long): CardEntity?
+    /** 3) Yeni ve vakti gelen yoksa: tekrarı en yakın olan */
+    @Query("SELECT * FROM cards WHERE status = 1 AND id != :excludeId AND $FILTER ORDER BY dueAt LIMIT 1")
+    suspend fun soonest(excludeId: Long, topic: String?, level: String?, maxRank: Int?, mineOnly: Boolean): CardEntity?
 
-    /** 3) Hepsi öğrenildiyse: tekrarı en yakın olan. */
-    @Query("SELECT * FROM cards WHERE id != :excludeId ORDER BY dueAt ASC LIMIT 1")
-    suspend fun soonest(excludeId: Long): CardEntity?
+    /** Çalışma ekranı kuyruğu: önce vakti gelen tekrarlar, sonra yeniler. */
+    @Query(
+        "SELECT * FROM cards WHERE ((status = 1 AND dueAt <= :now) OR status = 0) AND $FILTER " +
+            "ORDER BY status DESC, dueAt, CASE WHEN freqRank IS NULL THEN 1 ELSE 0 END, freqRank, id LIMIT :limit"
+    )
+    suspend fun studyQueue(now: Long, limit: Int, topic: String?, level: String?, maxRank: Int?, mineOnly: Boolean): List<CardEntity>
 
-    @Query("SELECT * FROM cards LIMIT 1")
-    suspend fun any(): CardEntity?
+    // --- Günlük etkinlik ---
+    @Query("INSERT OR IGNORE INTO activity(epochDay, answers) VALUES(:day, 0)")
+    suspend fun ensureDay(day: Long)
+
+    @Query("UPDATE activity SET answers = answers + 1 WHERE epochDay = :day")
+    suspend fun incrementDay(day: Long)
+
+    @Query("SELECT * FROM activity WHERE answers > 0")
+    fun observeActivity(): Flow<List<ActivityEntity>>
+
+    @Query("SELECT epochDay FROM activity WHERE answers > 0")
+    suspend fun activeDays(): List<Long>
 }
