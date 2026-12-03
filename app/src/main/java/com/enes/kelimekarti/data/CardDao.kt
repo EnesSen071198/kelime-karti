@@ -58,6 +58,12 @@ interface CardDao {
     @Query("UPDATE activity SET answers = answers + 1 WHERE epochDay = :day")
     suspend fun incrementDay(day: Long)
 
+    @Query("INSERT OR REPLACE INTO activity(epochDay, answers) VALUES(:day, :answers)")
+    suspend fun setDay(day: Long, answers: Int)
+
+    @Query("SELECT * FROM cards WHERE builtin = 1 AND freqRank IS NOT NULL ORDER BY freqRank LIMIT :limit")
+    suspend fun topFrequent(limit: Int): List<CardEntity>
+
     @Query("SELECT * FROM activity WHERE answers > 0")
     fun observeActivity(): Flow<List<ActivityEntity>>
 

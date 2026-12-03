@@ -99,6 +99,24 @@ class CardRepository private constructor(private val context: Context, private v
         dao.update(card.copy(status = CardStatus.NEW, repetitions = 0, intervalDays = 0, easeFactor = 2.5, dueAt = 0, lastReviewedAt = null))
     }
 
+    /** Yalnızca mağaza ekran görüntüleri için örnek ilerleme (CI'da --ez demo true). Bir kez çalışır. */
+    suspend fun seedDemoProgress() {
+        if (dao.activeDays().isNotEmpty()) return
+        val now = System.currentTimeMillis()
+        val day = 24 * 60 * 60 * 1000L
+        dao.topFrequent(160).forEachIndexed { i, c ->
+            val updated = when {
+                i % 3 == 0 -> c.copy(status = CardStatus.KNOWN, lastReviewedAt = now)
+                i % 3 == 1 && i < 100 -> c.copy(status = CardStatus.LEARNING, repetitions = 3, intervalDays = 25, dueAt = now + 20 * day, lastReviewedAt = now)
+                i % 5 == 2 -> c.copy(status = CardStatus.LEARNING, repetitions = 1, intervalDays = 1, dueAt = now - 60_000, lastReviewedAt = now - day)
+                else -> null
+            }
+            if (updated != null) dao.update(updated)
+        }
+        val today = LocalDate.now().toEpochDay()
+        listOf(14, 9, 12, 20, 11, 15, 7).forEachIndexed { i, n -> dao.setDay(today - 6 + i, n) }
+    }
+
     private suspend fun recordActivity() {
         val today = LocalDate.now().toEpochDay()
         dao.ensureDay(today)

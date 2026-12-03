@@ -48,10 +48,41 @@ jobs:
             echo "::warning::Yükleme anahtarı secret'ları yok; AAB imzasız, yayınlanmadı."
           fi
 
+      - name: İmzasız AAB'yi sakla (yerelde imzalamak için)
+        run: cp app/build/outputs/bundle/release/app-release.aab "out-unsigned.aab"
+
       - uses: actions/upload-artifact@v4
         with:
-          name: KelimeKarti-${{ github.run_number }}
+          name: aab-unsigned
+          path: out-unsigned.aab
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Kartiko-${{ github.run_number }}
           path: out/
+
+      - name: Emülatör için KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Mağaza ekran görüntüleri (emülatör, 1080x1920)
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_2
+          disable-animations: true
+          script: bash scripts/screenshots.sh
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: shots/
 
       - name: Release (son sürüm)
         uses: softprops/action-gh-release@v2

@@ -55,7 +55,7 @@ import com.enes.kelimekarti.data.Topics
 import kotlinx.coroutines.launch
 
 @Composable
-fun StudyScreen(deck: Deck, repo: CardRepository, onClose: () -> Unit) {
+fun StudyScreen(deck: Deck, repo: CardRepository, initialFlipped: Boolean = false, onClose: () -> Unit) {
     val scope = rememberCoroutineScope()
     var queue by remember { mutableStateOf<List<CardEntity>?>(null) }
     var index by remember { mutableIntStateOf(0) }
@@ -65,7 +65,7 @@ fun StudyScreen(deck: Deck, repo: CardRepository, onClose: () -> Unit) {
     LaunchedEffect(deck, reload) {
         queue = repo.studyQueue(deck, limit = 20)
         index = 0
-        flipped = false
+        flipped = initialFlipped && reload == 0
     }
 
     fun next(action: suspend (CardEntity) -> Unit) {

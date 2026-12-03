@@ -38,8 +38,8 @@ import com.enes.kelimekarti.data.Deck
 import com.enes.kelimekarti.data.Topics
 
 @Composable
-fun CategoriesScreen(cards: List<CardEntity>, widgetDeck: Deck, onOpen: (Deck) -> Unit, onImport: () -> Unit) {
-    var tab by rememberSaveable { mutableIntStateOf(0) }
+fun CategoriesScreen(cards: List<CardEntity>, widgetDeck: Deck, onOpen: (Deck) -> Unit, onImport: () -> Unit, initialTab: Int = 0) {
+    var tab by rememberSaveable { mutableIntStateOf(initialTab) }
     val tabs = listOf("Sıklık", "Konu", "Seviye", "Listem")
     Column(Modifier.fillMaxSize()) {
         Text(

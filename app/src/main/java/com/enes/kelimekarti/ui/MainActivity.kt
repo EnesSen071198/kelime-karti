@@ -53,7 +53,10 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         val repo = CardRepository.get(this)
         val settings = Settings(this)
-        setContent { KelimeTheme { App(repo, settings) } }
+        // Mağaza ekran görüntüleri için (CI emülatöründe): --es shot home|topics|study|studyback|detail --ez demo true
+        val shot = intent.getStringExtra("shot")
+        val demo = intent.getBooleanExtra("demo", false)
+        setContent { KelimeTheme { App(repo, settings, shot, demo) } }
     }
 
     override fun onStop() {
@@ -64,11 +67,16 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-private fun App(repo: CardRepository, settings: Settings) {
+private fun App(repo: CardRepository, settings: Settings, shot: String? = null, demo: Boolean = false) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
 
-    LaunchedEffect(Unit) { withContext(Dispatchers.IO) { repo.ensureSeeded() } }
+    LaunchedEffect(Unit) {
+        withContext(Dispatchers.IO) {
+            repo.ensureSeeded()
+            if (demo) repo.seedDemoProgress()
+        }
+    }
 
     val cards by remember { repo.observeAll() }.collectAsState(initial = emptyList())
     val activity by remember { repo.observeActivity() }.collectAsState(initial = emptyList())
@@ -80,9 +88,9 @@ private fun App(repo: CardRepository, settings: Settings) {
     var interval by remember { mutableIntStateOf(settings.intervalMinutes) }
     var goal by remember { mutableIntStateOf(settings.dailyGoal) }
 
-    var tab by remember { mutableIntStateOf(0) }
-    var studyDeck by remember { mutableStateOf<Deck?>(null) }
-    var detailDeck by remember { mutableStateOf<Deck?>(null) }
+    var tab by remember { mutableIntStateOf(if (shot == "topics") 2 else 0) }
+    var studyDeck by remember { mutableStateOf<Deck?>(if (shot == "study" || shot == "studyback") Deck.Freq(2000) else null) }
+    var detailDeck by remember { mutableStateOf<Deck?>(if (shot == "detail") Deck.Level("B2") else null) }
 
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) scope.launch {
@@ -132,7 +140,7 @@ private fun App(repo: CardRepository, settings: Settings) {
             val study = studyDeck
             val detail = detailDeck
             when {
-                study != null -> StudyScreen(study, repo) { studyDeck = null }
+                study != null -> StudyScreen(study, repo, initialFlipped = shot == "studyback") { studyDeck = null }
                 detail != null -> DeckDetailScreen(
                     deck = detail,
                     cards = cards,
@@ -152,7 +160,7 @@ private fun App(repo: CardRepository, settings: Settings) {
                     onChangeDeck = { tab = 2 },
                     onPinWidget = { pinWidget(context) },
                 )
-                tab == 2 -> CategoriesScreen(cards, widgetDeck, onOpen = { detailDeck = it }, onImport = importList)
+                tab == 2 -> CategoriesScreen(cards, widgetDeck, onOpen = { detailDeck = it }, onImport = importList, initialTab = if (shot == "topics") 1 else 0)
                 else -> SettingsScreen(
                     intervalMinutes = interval,
                     onInterval = { settings.intervalMinutes = it; interval = it; WidgetScheduler.reschedule(context) },
